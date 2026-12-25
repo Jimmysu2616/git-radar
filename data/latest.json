@@ -1,13 +1,13 @@
 {
   "meta": {
-    "date": "2026-12-24",
-    "runAt": "2026-12-24T07:04:54.574Z",
+    "date": "2026-12-25",
+    "runAt": "2026-12-25T07:26:50.240Z",
     "auth": "token",
     "apiCalls": 75,
     "rateLimit": {
       "limit": 5000,
       "remaining": 4938,
-      "reset": 1798099491
+      "reset": 1798187206
     },
     "cacheMisses": 0,
     "readmeFetched": 60,
@@ -15,71 +15,71 @@
     "queries": [
       {
         "name": "近 30 天新建",
-        "q": "created:>=2026-11-24 stars:>=50",
+        "q": "created:>=2026-11-25 stars:>=50",
         "why": "三十天内新冒头、已经有人注意到的小项目",
         "count": 50,
         "added": 50,
-        "total": 8103
+        "total": 7631
       },
       {
         "name": "近 90 天新建",
-        "q": "created:>=2026-09-25 stars:>=200",
+        "q": "created:>=2026-09-26 stars:>=200",
         "why": "稍长窗口，补 30 天池子的空",
         "count": 50,
         "added": 43,
-        "total": 6658
+        "total": 7175
       },
       {
         "name": "近 3 天活跃",
-        "q": "pushed:>=2026-12-21 stars:>=500",
+        "q": "pushed:>=2026-12-22 stars:>=500",
         "why": "trending 的替代：还在被真实提交的高星项目",
         "count": 50,
         "added": 50,
-        "total": 20889
+        "total": 19918
       },
       {
         "name": "近 7 天活跃",
-        "q": "pushed:>=2026-12-17 stars:>=150",
+        "q": "pushed:>=2026-12-18 stars:>=150",
         "why": "活跃但规模小一些，避免只看到巨头",
         "count": 50,
-        "added": 1,
-        "total": 52664
+        "added": 4,
+        "total": 52302
       },
       {
         "name": "主题 · agent",
-        "q": "topic:ai-agents stars:>=100 pushed:>=2026-12-10",
+        "q": "topic:ai-agents stars:>=100 pushed:>=2026-12-11",
         "why": "AI 类项目是当前最容易交付的一批",
         "count": 50,
-        "added": 41,
-        "total": 2391
+        "added": 40,
+        "total": 2398
       },
       {
         "name": "主题 · mcp",
-        "q": "topic:mcp stars:>=50 pushed:>=2026-12-10",
+        "q": "topic:mcp stars:>=50 pushed:>=2026-12-11",
         "why": "MCP 是 2026 年的新交付形态",
         "count": 50,
-        "added": 23,
-        "total": 3564
+        "added": 25,
+        "total": 3581
       },
       {
         "name": "主题 · seo",
-        "q": "topic:seo stars:>=100 pushed:>=2026-11-24",
+        "q": "topic:seo stars:>=100 pushed:>=2026-11-25",
         "why": "SEO 是买家愿意直接付费的方向",
         "count": 50,
         "added": 49,
-        "total": 140
+        "total": 137
       },
       {
         "name": "主题 · 效率工具",
-        "q": "topic:productivity stars:>=300 pushed:>=2026-12-10",
+        "q": "topic:productivity stars:>=300 pushed:>=2026-12-11",
         "why": "小而全的效率工具，最容易包一层界面卖",
         "count": 50,
         "added": 47,
-        "total": 258
+        "total": 278
       },
       {
         "name": "关键词 · 电商",
-        "q": "电商 stars:>=100 pushed:>=2026-11-24",
+        "q": "电商 stars:>=100 pushed:>=2026-11-25",
         "why": "垂直行业，可接手度 +8",
         "count": 38,
         "added": 38,
@@ -91,27 +91,27 @@
         "why": "排盘引擎一类的垂直小工具，需求明确",
         "count": 50,
         "added": 50,
-        "total": 188
+        "total": 189
       },
       {
         "name": "主题 · 自动化",
-        "q": "topic:automation stars:>=200 pushed:>=2026-12-10",
+        "q": "topic:automation stars:>=200 pushed:>=2026-12-11",
         "why": "能自动化的事才有交付价值",
         "count": 50,
         "added": 42,
-        "total": 753
+        "total": 637
       },
       {
         "name": "主题 · 浏览器插件",
-        "q": "topic:chrome-extension stars:>=100 pushed:>=2026-12-10",
+        "q": "topic:chrome-extension stars:>=100 pushed:>=2026-12-11",
         "why": "插件是最好卖的一种形态",
         "count": 50,
         "added": 47,
-        "total": 322
+        "total": 314
       },
       {
         "name": "主题 · 微信生态",
-        "q": "topic:weixin stars:>=50 pushed:>=2026-12-10",
+        "q": "topic:weixin stars:>=50 pushed:>=2026-12-11",
         "why": "中文买家最集中的场景",
         "count": 24,
         "added": 24,
@@ -119,30 +119,30 @@
       },
       {
         "name": "主题 · SaaS",
-        "q": "topic:saas stars:>=200 pushed:>=2026-12-10",
+        "q": "topic:saas stars:>=200 pushed:>=2026-12-11",
         "why": "已经有人付费的形态",
         "count": 50,
         "added": 50,
-        "total": 60
+        "total": 58
       },
       {
         "name": "主题 · 采集",
-        "q": "topic:scraping stars:>=300 pushed:>=2026-12-10",
+        "q": "topic:scraping stars:>=300 pushed:>=2026-12-11",
         "why": "采集类是最常见的副业需求",
         "count": 50,
-        "added": 47,
-        "total": 54
+        "added": 46,
+        "total": 57
       }
     ],
     "counts": {
-      "unique": 602,
-      "redlined": 71,
-      "lowScore": 304,
+      "unique": 605,
+      "redlined": 72,
+      "lowScore": 306,
       "qualified": 227,
       "picked": 8
     },
-    "topScore": 87,
-    "avgScore": 84,
+    "topScore": 84,
+    "avgScore": 80,
     "gradeCount": {
       "A": 8
     },
@@ -173,40 +173,394 @@
   },
   "picks": [
     {
-      "fullName": "mortalRain/llmall",
-      "name": "llmall",
-      "owner": "mortalRain",
+      "fullName": "iniwap/AIWriteX",
+      "name": "AIWriteX",
+      "owner": "iniwap",
       "ownerType": "User",
-      "url": "https://github.com/mortalRain/llmall",
-      "homepage": "",
-      "description": "同城生活电商平台·微服务+AI",
-      "language": "Java",
-      "license": "MIT",
-      "stars": 111,
-      "forks": 0,
-      "openIssues": 0,
-      "sizeMB": 19.9,
-      "createdAt": "2026-10-14T10:17:28Z",
-      "pushedAt": "2026-12-03T11:28:22Z",
-      "ageDays": 70,
-      "idleDays": 20,
+      "url": "https://github.com/iniwap/AIWriteX",
+      "homepage": "https://aiwritex.voidai.cc",
+      "description": "AIWriteX - 微信公众号全自动AI工具：全网热搜舆情聚合+趋势分析+爆款选题+文章采集+一键生成排版发布 | AI自动配图 | 去AI味、过朱雀检测 | 支持小红书/百家号/头条等多平台 | 洗稿润色支持多账号 | 专家赛道 | 小绿书贴图 | 短视频文案 | 手机控制 | 小说连载 | 短剧剧本 | 爆文10w+神器",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 2484,
+      "forks": 453,
+      "openIssues": 6,
+      "sizeMB": 19.2,
+      "createdAt": "2025-04-02T07:28:12Z",
+      "pushedAt": "2026-12-25T07:24:19Z",
+      "ageDays": 631,
+      "idleDays": 0,
       "topics": [
-        "docker-compose",
-        "elasticsearch",
-        "grafana",
-        "java",
-        "python",
-        "rabbitmq",
-        "redis",
-        "spring-boot",
-        "spring-cloud-alibaba",
-        "vue3"
+        "agents",
+        "ai-agents",
+        "ai-auto-wxgzh",
+        "ai-wx",
+        "aipy",
+        "aipyapp",
+        "aixiezuo",
+        "baowen",
+        "crewai",
+        "gongzhonghao-a",
+        "openclaw",
+        "qu-ai-wei",
+        "search-tool",
+        "web-search",
+        "wechat",
+        "weixin",
+        "wx",
+        "wx-template",
+        "wxgzh",
+        "xiaohongshu"
       ],
       "archived": false,
       "sources": [
-        "关键词 · 电商"
+        "主题 · 微信生态"
       ],
-      "score": 87,
+      "score": 84,
+      "baseScore": 76,
+      "grade": "A",
+      "dims": [
+        {
+          "key": "license",
+          "label": "许可证",
+          "max": 25,
+          "source": "api",
+          "value": "Apache-2.0",
+          "score": 25,
+          "basis": "license.spdx_id = Apache-2.0（MIT/Apache 这类，改完能闭源卖）"
+        },
+        {
+          "key": "lang",
+          "label": "上手成本",
+          "max": 20,
+          "source": "api+rule",
+          "value": "Python",
+          "score": 20,
+          "basis": "language = Python → 语言分档 20"
+        },
+        {
+          "key": "demand",
+          "label": "需求真实",
+          "max": 20,
+          "source": "api+rule",
+          "value": "6/2484",
+          "score": 6,
+          "basis": "待处理 6 / 星数 2484 = 0.24% < 0.5% → 6（星多但没人提问，多是「点个星就走了」，6 为外推值）；注意 open_issues_count 含 PR"
+        },
+        {
+          "key": "zh",
+          "label": "中文友好",
+          "max": 15,
+          "source": "heuristic",
+          "value": 15,
+          "score": 15,
+          "basis": "描述汉字占比 73% > 15% → +8；README 前 2000 字汉字占比 77% > 8% → +7；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
+        },
+        {
+          "key": "size",
+          "label": "交付轻重",
+          "max": 10,
+          "source": "api+rule",
+          "value": "19.2 MB",
+          "score": 9,
+          "basis": "仓库 19.2 MB，在 5–100 MB 之间 → 线性插值 9（插值是本脚本外推）"
+        },
+        {
+          "key": "fresh",
+          "label": "时效红利",
+          "max": 10,
+          "source": "api+rule",
+          "value": "631 天",
+          "score": 1,
+          "basis": "建于 631 天前 ≥ 180 天 → 1（半年前的老项目）"
+        }
+      ],
+      "adjust": {
+        "total": 8,
+        "raw": 8,
+        "clamped": false,
+        "items": [
+          {
+            "label": "垂直行业",
+            "delta": 8,
+            "reason": "命中「小红书」：能对上具体行业，买家能直接找到"
+          }
+        ],
+        "note": ""
+      },
+      "readmeFetched": true,
+      "readmeHanRatio": 0.7724,
+      "readmeHead": "AIWriteX- 微信公众号AI写作助手 | CrewAI多智能体爆文生成神器 AIWriteX 新一代智能内容创作平台 ：一键全自动热点选题 + 实时搜索借鉴 + AI创意生成 + 精美排版 + AI自动配图 + 微信公众号自动发布，融合 AI + 全网热点雷达 + 微信文章采集下载 + 深度洗稿与内容挖掘 + 多智能体协作 + 去AI味润色 + 手机智能体控制/类OpenClaw + 系统智能自进化 ，让你的文章快人一步、阅读量10w+不是梦！ > 想先看看效果？ 👉",
+      "starsDelta": {
+        "value": 6,
+        "sinceDays": 1,
+        "since": "2026-12-24"
+      },
+      "revisit": false,
+      "revisitReason": "",
+      "why": "强项是许可证（25/25），Apache-2.0。垂直行业 +8。Python 写的，今晚能跑起来。"
+    },
+    {
+      "fullName": "elmohq/elmo",
+      "name": "elmo",
+      "owner": "elmohq",
+      "ownerType": "Organization",
+      "url": "https://github.com/elmohq/elmo",
+      "homepage": "https://www.elmohq.com",
+      "description": "Open-source Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Track how ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok, and Google AI Overviews mention and cite your brand in AI search. MIT-licensed, self-hostable, every metric auditable in code.",
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 953,
+      "forks": 291,
+      "openIssues": 156,
+      "sizeMB": 35.6,
+      "createdAt": "2025-08-29T20:44:38Z",
+      "pushedAt": "2026-12-25T01:31:15Z",
+      "ageDays": 482,
+      "idleDays": 0,
+      "topics": [
+        "aeo",
+        "ai-engine-optimization",
+        "ai-search-visibility",
+        "ai-seo",
+        "ai-visibility",
+        "ai-visibility-tracker",
+        "aio",
+        "answer-engine-optimization",
+        "chatgpt",
+        "copilot",
+        "gemini",
+        "generative-engine-optimization",
+        "geo",
+        "geo-optimization",
+        "grok",
+        "llmo",
+        "marketing",
+        "open-source",
+        "self-hosted",
+        "seo"
+      ],
+      "archived": false,
+      "sources": [
+        "主题 · seo"
+      ],
+      "score": 81,
+      "baseScore": 73,
+      "grade": "A",
+      "dims": [
+        {
+          "key": "license",
+          "label": "许可证",
+          "max": 25,
+          "source": "api",
+          "value": "MIT",
+          "score": 25,
+          "basis": "license.spdx_id = MIT（MIT/Apache 这类，改完能闭源卖）"
+        },
+        {
+          "key": "lang",
+          "label": "上手成本",
+          "max": 20,
+          "source": "api+rule",
+          "value": "TypeScript",
+          "score": 20,
+          "basis": "language = TypeScript → 语言分档 20"
+        },
+        {
+          "key": "demand",
+          "label": "需求真实",
+          "max": 20,
+          "source": "api+rule",
+          "value": "156/953",
+          "score": 20,
+          "basis": "待处理 156 / 星数 953 = 16.37% ≥ 2% → 满（真有人在用、在问、在等回复）；注意 open_issues_count 含 PR"
+        },
+        {
+          "key": "zh",
+          "label": "中文友好",
+          "max": 15,
+          "source": "heuristic",
+          "value": 0,
+          "score": 0,
+          "basis": "描述汉字占比 0% ≤ 15% → +0；README 前 2000 字汉字占比 0% ≤ 8% → +0；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
+        },
+        {
+          "key": "size",
+          "label": "交付轻重",
+          "max": 10,
+          "source": "api+rule",
+          "value": "35.6 MB",
+          "score": 7,
+          "basis": "仓库 35.6 MB，在 5–100 MB 之间 → 线性插值 7（插值是本脚本外推）"
+        },
+        {
+          "key": "fresh",
+          "label": "时效红利",
+          "max": 10,
+          "source": "api+rule",
+          "value": "482 天",
+          "score": 1,
+          "basis": "建于 482 天前 ≥ 180 天 → 1（半年前的老项目）"
+        }
+      ],
+      "adjust": {
+        "total": 8,
+        "raw": 8,
+        "clamped": false,
+        "items": [
+          {
+            "label": "垂直行业",
+            "delta": 8,
+            "reason": "命中「seo」：能对上具体行业，买家能直接找到"
+          }
+        ],
+        "note": ""
+      },
+      "readmeFetched": true,
+      "readmeHanRatio": 0,
+      "readmeHead": "Open source AI visibility tracking and optimization. Learn more » &nbsp; &nbsp; &nbsp; &nbsp; > [!TIP] > Don't want to self-host? Elmo Cloud runs the same open-source platform for you, with managed hosting and automatic updates, from $29/mo",
+      "starsDelta": {
+        "value": 1,
+        "sinceDays": 1,
+        "since": "2026-12-24"
+      },
+      "revisit": false,
+      "revisitReason": "",
+      "why": "强项是许可证（25/25），MIT。垂直行业 +8。TypeScript 写的，今晚能跑起来。"
+    },
+    {
+      "fullName": "ichioda/captain",
+      "name": "captain",
+      "owner": "ichioda",
+      "ownerType": "User",
+      "url": "https://github.com/ichioda/captain",
+      "homepage": "https://captain.udp.re",
+      "description": "Full feature multi-service captcha solver",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars": 546,
+      "forks": 90,
+      "openIssues": 3,
+      "sizeMB": 6,
+      "createdAt": "2026-12-19T18:49:05Z",
+      "pushedAt": "2026-12-24T16:52:58Z",
+      "ageDays": 5,
+      "idleDays": 0,
+      "topics": [
+        "captcha",
+        "computer-vision",
+        "decision-model",
+        "scraping",
+        "solver"
+      ],
+      "archived": false,
+      "sources": [
+        "主题 · 采集"
+      ],
+      "score": 81,
+      "baseScore": 81,
+      "grade": "A",
+      "dims": [
+        {
+          "key": "license",
+          "label": "许可证",
+          "max": 25,
+          "source": "api",
+          "value": "Apache-2.0",
+          "score": 25,
+          "basis": "license.spdx_id = Apache-2.0（MIT/Apache 这类，改完能闭源卖）"
+        },
+        {
+          "key": "lang",
+          "label": "上手成本",
+          "max": 20,
+          "source": "api+rule",
+          "value": "TypeScript",
+          "score": 20,
+          "basis": "language = TypeScript → 语言分档 20"
+        },
+        {
+          "key": "demand",
+          "label": "需求真实",
+          "max": 20,
+          "source": "api+rule",
+          "value": "3/546",
+          "score": 16,
+          "basis": "待处理 3 / 星数 546 = 0.55%，落在 0.5%–2% → 16；注意 open_issues_count 含 PR"
+        },
+        {
+          "key": "zh",
+          "label": "中文友好",
+          "max": 15,
+          "source": "heuristic",
+          "value": 0,
+          "score": 0,
+          "basis": "描述汉字占比 0% ≤ 15% → +0；README 前 2000 字汉字占比 0% ≤ 8% → +0；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
+        },
+        {
+          "key": "size",
+          "label": "交付轻重",
+          "max": 10,
+          "source": "api+rule",
+          "value": "6.0 MB",
+          "score": 10,
+          "basis": "仓库 6.0 MB，在 5–100 MB 之间 → 线性插值 10（插值是本脚本外推）"
+        },
+        {
+          "key": "fresh",
+          "label": "时效红利",
+          "max": 10,
+          "source": "api+rule",
+          "value": "5 天",
+          "score": 10,
+          "basis": "建于 5 天前 ≤ 30 天 → 满"
+        }
+      ],
+      "adjust": {
+        "total": 0,
+        "raw": 0,
+        "clamped": false,
+        "items": [],
+        "note": "没有命中任何加减分规则"
+      },
+      "readmeFetched": true,
+      "readmeHanRatio": 0.0024,
+      "readmeHead": "English · 简体中文 · Русский · Documentation A scalable, modular and open-source captcha solving service. One HTTP API solves reCAPTCHA v2, GeeTest v4 and Cloudflare challenges in real browsers, with the decision model you choose. It installs w",
+      "starsDelta": null,
+      "revisit": false,
+      "revisitReason": "",
+      "why": "强项是许可证（25/25），Apache-2.0。TypeScript 写的，今晚能跑起来。"
+    },
+    {
+      "fullName": "Jakeschincariol/day-trader-skill",
+      "name": "day-trader-skill",
+      "owner": "Jakeschincariol",
+      "ownerType": "User",
+      "url": "https://github.com/Jakeschincariol/day-trader-skill",
+      "homepage": "",
+      "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 13261,
+      "forks": 3245,
+      "openIssues": 94,
+      "sizeMB": 0.4,
+      "createdAt": "2026-10-20T14:17:54Z",
+      "pushedAt": "2026-10-20T14:18:00Z",
+      "ageDays": 65,
+      "idleDays": 65,
+      "topics": [
+        "backtesting",
+        "claude",
+        "claude-skills",
+        "day-trading",
+        "stock-market"
+      ],
+      "archived": false,
+      "sources": [
+        "近 90 天新建"
+      ],
+      "score": 79,
       "baseScore": 79,
       "grade": "A",
       "dims": [
@@ -224,371 +578,18 @@
           "label": "上手成本",
           "max": 20,
           "source": "api+rule",
-          "value": "Java",
+          "value": "Python",
+          "score": 20,
+          "basis": "language = Python → 语言分档 20"
+        },
+        {
+          "key": "demand",
+          "label": "需求真实",
+          "max": 20,
+          "source": "api+rule",
+          "value": "94/13261",
           "score": 16,
-          "basis": "language = Java → 语言分档 16"
-        },
-        {
-          "key": "demand",
-          "label": "需求真实",
-          "max": 20,
-          "source": "api+rule",
-          "value": "0/111",
-          "score": 6,
-          "basis": "待处理 0 / 星数 111 = 0.00% < 0.5% → 6（星多但没人提问，多是「点个星就走了」，6 为外推值）；注意 open_issues_count 含 PR"
-        },
-        {
-          "key": "zh",
-          "label": "中文友好",
-          "max": 15,
-          "source": "heuristic",
-          "value": 15,
-          "score": 15,
-          "basis": "描述汉字占比 73% > 15% → +8；README 前 2000 字汉字占比 71% > 8% → +7；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
-        },
-        {
-          "key": "size",
-          "label": "交付轻重",
-          "max": 10,
-          "source": "api+rule",
-          "value": "19.9 MB",
-          "score": 9,
-          "basis": "仓库 19.9 MB，在 5–100 MB 之间 → 线性插值 9（插值是本脚本外推）"
-        },
-        {
-          "key": "fresh",
-          "label": "时效红利",
-          "max": 10,
-          "source": "api+rule",
-          "value": "70 天",
-          "score": 8,
-          "basis": "建于 70 天前，在 30–180 天之间 → 线性插值 8（插值是本脚本外推）"
-        }
-      ],
-      "adjust": {
-        "total": 8,
-        "raw": 8,
-        "clamped": false,
-        "items": [
-          {
-            "label": "垂直行业",
-            "delta": 8,
-            "reason": "命中「电商」：能对上具体行业，买家能直接找到"
-          }
-        ],
-        "note": ""
-      },
-      "readmeFetched": true,
-      "readmeHanRatio": 0.709,
-      "readmeHead": "同城生活电商平台 · llmall + AI 基于 Spring Cloud Alibaba 的同城生活电商平台，覆盖从门店浏览到到店核销的消费链路，并集成基于 LangGraph 与 DeepSeek 的商家 AI 经营助手。 - 电商链路 · 商品、购物车、订单、余额支付、优惠券和员工核销按业务域拆分。 - 商家 Copilot · 用对话对比门店经营，追问差异，生成并修改营销方案，再交由门店 OWNER 审批。 - 工程验证 · 在明确的测试边界内验证重复扣款防护、消息",
-      "starsDelta": {
-        "value": 0,
-        "sinceDays": 1,
-        "since": "2026-12-23"
-      },
-      "revisit": false,
-      "revisitReason": "",
-      "why": "强项是许可证（25/25），MIT。垂直行业 +8。"
-    },
-    {
-      "fullName": "JuneYaooo/social-account-doctor",
-      "name": "social-account-doctor",
-      "owner": "JuneYaooo",
-      "ownerType": "User",
-      "url": "https://github.com/JuneYaooo/social-account-doctor",
-      "homepage": "",
-      "description": "小红书/抖音/快手/视频号/B站 自媒体账号体检+爆款拆解工具。扫同赛道找对标、拆爆款为什么爆、诊断为什么没人看，顺手出可粘贴仿写初稿。支持带货电商模式。支持codex, claude code, workbuddy",
-      "language": "Python",
-      "license": "MIT",
-      "stars": 456,
-      "forks": 47,
-      "openIssues": 0,
-      "sizeMB": 3.6,
-      "createdAt": "2026-04-21T09:30:44Z",
-      "pushedAt": "2026-12-16T14:03:42Z",
-      "ageDays": 246,
-      "idleDays": 7,
-      "topics": [
-        "ai-agent",
-        "ai-agents",
-        "claude-code-skills",
-        "content-analytics",
-        "copywriting",
-        "douyin",
-        "e-commerce",
-        "skills",
-        "social-media-tools",
-        "xiaohongshu"
-      ],
-      "archived": false,
-      "sources": [
-        "关键词 · 电商"
-      ],
-      "score": 85,
-      "baseScore": 77,
-      "grade": "A",
-      "dims": [
-        {
-          "key": "license",
-          "label": "许可证",
-          "max": 25,
-          "source": "api",
-          "value": "MIT",
-          "score": 25,
-          "basis": "license.spdx_id = MIT（MIT/Apache 这类，改完能闭源卖）"
-        },
-        {
-          "key": "lang",
-          "label": "上手成本",
-          "max": 20,
-          "source": "api+rule",
-          "value": "Python",
-          "score": 20,
-          "basis": "language = Python → 语言分档 20"
-        },
-        {
-          "key": "demand",
-          "label": "需求真实",
-          "max": 20,
-          "source": "api+rule",
-          "value": "0/456",
-          "score": 6,
-          "basis": "待处理 0 / 星数 456 = 0.00% < 0.5% → 6（星多但没人提问，多是「点个星就走了」，6 为外推值）；注意 open_issues_count 含 PR"
-        },
-        {
-          "key": "zh",
-          "label": "中文友好",
-          "max": 15,
-          "source": "heuristic",
-          "value": 15,
-          "score": 15,
-          "basis": "描述汉字占比 63% > 15% → +8；README 前 2000 字汉字占比 73% > 8% → +7；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
-        },
-        {
-          "key": "size",
-          "label": "交付轻重",
-          "max": 10,
-          "source": "api+rule",
-          "value": "3.6 MB",
-          "score": 10,
-          "basis": "仓库 3.6 MB ≤ 5 MB → 满"
-        },
-        {
-          "key": "fresh",
-          "label": "时效红利",
-          "max": 10,
-          "source": "api+rule",
-          "value": "246 天",
-          "score": 1,
-          "basis": "建于 246 天前 ≥ 180 天 → 1（半年前的老项目）"
-        }
-      ],
-      "adjust": {
-        "total": 8,
-        "raw": 8,
-        "clamped": false,
-        "items": [
-          {
-            "label": "垂直行业",
-            "delta": 8,
-            "reason": "命中「电商」：能对上具体行业，买家能直接找到"
-          }
-        ],
-        "note": ""
-      },
-      "readmeFetched": true,
-      "readmeHanRatio": 0.7313,
-      "readmeHead": "social-account-doctor > 小红书 / 抖音 / 快手 / 视频号 / B 站 自媒体的 账号体检 + 爆款拆解 工具，另含 证据驱动的带货素材审查与脚本生成 。 > 给它一个账号链接，它告诉你：你的号在同赛道什么位置、top 在做什么你没做、这条为什么不爆、下一步该往哪改。顺手出一版可粘贴的仿写初稿。 > 给它带货账号、平台视频链接或本地视频，它会结合相似对标诊断账号和内容；给商品详情/SKU/资质材料，还能生成可溯源的事实卡、口播脚本和分镜。 > 📢",
-      "starsDelta": {
-        "value": 0,
-        "sinceDays": 1,
-        "since": "2026-12-23"
-      },
-      "revisit": false,
-      "revisitReason": "",
-      "why": "强项是许可证（25/25），MIT。垂直行业 +8。Python 写的，今晚能跑起来。"
-    },
-    {
-      "fullName": "jinchenma94/bazi-skill",
-      "name": "bazi-skill",
-      "owner": "jinchenma94",
-      "ownerType": "User",
-      "url": "https://github.com/jinchenma94/bazi-skill",
-      "homepage": "",
-      "description": "四柱八字命理分析",
-      "language": "Python",
-      "license": "MIT",
-      "stars": 4512,
-      "forks": 669,
-      "openIssues": 15,
-      "sizeMB": 0,
-      "createdAt": "2026-04-04T18:27:34Z",
-      "pushedAt": "2026-12-11T16:59:37Z",
-      "ageDays": 263,
-      "idleDays": 12,
-      "topics": [],
-      "archived": false,
-      "sources": [
-        "关键词 · 命理"
-      ],
-      "score": 85,
-      "baseScore": 77,
-      "grade": "A",
-      "dims": [
-        {
-          "key": "license",
-          "label": "许可证",
-          "max": 25,
-          "source": "api",
-          "value": "MIT",
-          "score": 25,
-          "basis": "license.spdx_id = MIT（MIT/Apache 这类，改完能闭源卖）"
-        },
-        {
-          "key": "lang",
-          "label": "上手成本",
-          "max": 20,
-          "source": "api+rule",
-          "value": "Python",
-          "score": 20,
-          "basis": "language = Python → 语言分档 20"
-        },
-        {
-          "key": "demand",
-          "label": "需求真实",
-          "max": 20,
-          "source": "api+rule",
-          "value": "15/4512",
-          "score": 6,
-          "basis": "待处理 15 / 星数 4512 = 0.33% < 0.5% → 6（星多但没人提问，多是「点个星就走了」，6 为外推值）；注意 open_issues_count 含 PR"
-        },
-        {
-          "key": "zh",
-          "label": "中文友好",
-          "max": 15,
-          "source": "heuristic",
-          "value": 15,
-          "score": 15,
-          "basis": "描述汉字占比 100% > 15% → +8；README 前 2000 字汉字占比 70% > 8% → +7；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
-        },
-        {
-          "key": "size",
-          "label": "交付轻重",
-          "max": 10,
-          "source": "api+rule",
-          "value": "0.0 MB",
-          "score": 10,
-          "basis": "仓库 0.0 MB ≤ 5 MB → 满"
-        },
-        {
-          "key": "fresh",
-          "label": "时效红利",
-          "max": 10,
-          "source": "api+rule",
-          "value": "263 天",
-          "score": 1,
-          "basis": "建于 263 天前 ≥ 180 天 → 1（半年前的老项目）"
-        }
-      ],
-      "adjust": {
-        "total": 8,
-        "raw": 8,
-        "clamped": false,
-        "items": [
-          {
-            "label": "垂直行业",
-            "delta": 8,
-            "reason": "命中「命理」：能对上具体行业，买家能直接找到"
-          }
-        ],
-        "note": ""
-      },
-      "readmeFetched": true,
-      "readmeHanRatio": 0.6981,
-      "readmeHead": "赛博算命 Skill 基于 Claude Code 的八字排盘与命理分析工具。通过交互式对话收集出生信息，排出四柱八字，参照九本经典命理典籍进行专业分析。 功能 - 信息收集 — 逐步收集姓名、阳历/农历生日、出生时辰、性别、出生地等信息 - 排盘计算 — 自动排出年柱、月柱、日柱、时柱，计算大运与流年 - 综合分析 — 日主强弱、十神关系、五行平衡、格局判定、大运流年解读，以及事业、感情、健康等方面的建议 安装 > 注意 ：Claude Code 从 git 仓库根目录的 ",
-      "starsDelta": {
-        "value": 10,
-        "sinceDays": 1,
-        "since": "2026-12-23"
-      },
-      "revisit": false,
-      "revisitReason": "",
-      "why": "强项是许可证（25/25），MIT。垂直行业 +8。Python 写的，今晚能跑起来。"
-    },
-    {
-      "fullName": "walidboulanouar/freefall",
-      "name": "freefall",
-      "owner": "walidboulanouar",
-      "ownerType": "User",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "homepage": "freefall.run",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "language": "Python",
-      "license": "MIT",
-      "stars": 41963,
-      "forks": 7013,
-      "openIssues": 2475,
-      "sizeMB": 13.5,
-      "createdAt": "2026-12-15T00:03:35Z",
-      "pushedAt": "2026-12-23T22:29:55Z",
-      "ageDays": 9,
-      "idleDays": 0,
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "desktop-agent",
-        "gemini",
-        "linux",
-        "llm",
-        "macos",
-        "mcp",
-        "open-source",
-        "openai",
-        "screen-agent",
-        "skydive-alternative",
-        "swift",
-        "swiftui",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "archived": false,
-      "sources": [
-        "近 30 天新建",
-        "近 90 天新建",
-        "主题 · mcp"
-      ],
-      "score": 84,
-      "baseScore": 84,
-      "grade": "A",
-      "dims": [
-        {
-          "key": "license",
-          "label": "许可证",
-          "max": 25,
-          "source": "api",
-          "value": "MIT",
-          "score": 25,
-          "basis": "license.spdx_id = MIT（MIT/Apache 这类，改完能闭源卖）"
-        },
-        {
-          "key": "lang",
-          "label": "上手成本",
-          "max": 20,
-          "source": "api+rule",
-          "value": "Python",
-          "score": 20,
-          "basis": "language = Python → 语言分档 20"
-        },
-        {
-          "key": "demand",
-          "label": "需求真实",
-          "max": 20,
-          "source": "api+rule",
-          "value": "2475/41963",
-          "score": 20,
-          "basis": "待处理 2475 / 星数 41963 = 5.90% ≥ 2% → 满（真有人在用、在问、在等回复）；注意 open_issues_count 含 PR"
+          "basis": "待处理 94 / 星数 13261 = 0.71%，落在 0.5%–2% → 16；注意 open_issues_count 含 PR"
         },
         {
           "key": "zh",
@@ -604,18 +605,18 @@
           "label": "交付轻重",
           "max": 10,
           "source": "api+rule",
-          "value": "13.5 MB",
-          "score": 9,
-          "basis": "仓库 13.5 MB，在 5–100 MB 之间 → 线性插值 9（插值是本脚本外推）"
+          "value": "0.4 MB",
+          "score": 10,
+          "basis": "仓库 0.4 MB ≤ 5 MB → 满"
         },
         {
           "key": "fresh",
           "label": "时效红利",
           "max": 10,
           "source": "api+rule",
-          "value": "9 天",
-          "score": 10,
-          "basis": "建于 9 天前 ≤ 30 天 → 满"
+          "value": "65 天",
+          "score": 8,
+          "basis": "建于 65 天前，在 30–180 天之间 → 线性插值 8（插值是本脚本外推）"
         }
       ],
       "adjust": {
@@ -627,50 +628,292 @@
       },
       "readmeFetched": true,
       "readmeHanRatio": 0,
-      "readmeHead": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a m",
+      "readmeHead": "The Day Trader skill 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar. Free, MIT, no signup, no API key. The tools are plain Python",
       "starsDelta": {
-        "value": 1318,
+        "value": 98,
         "sinceDays": 1,
-        "since": "2026-12-23"
+        "since": "2026-12-24"
       },
       "revisit": false,
       "revisitReason": "",
       "why": "强项是许可证（25/25），MIT。Python 写的，今晚能跑起来。"
     },
     {
-      "fullName": "PhialsBasement/LibreCrawl",
-      "name": "LibreCrawl",
-      "owner": "PhialsBasement",
-      "ownerType": "User",
-      "url": "https://github.com/PhialsBasement/LibreCrawl",
-      "homepage": "",
-      "description": "Free desktop SEO crawler - open source alternative to Screaming Frog and similar tools. Crawl websites, analyze links, extract SEO data, and export results without subscription fees. Fully customizable and extensible!",
-      "language": "Python",
+      "fullName": "vercel/next-forge",
+      "name": "next-forge",
+      "owner": "vercel",
+      "ownerType": "Organization",
+      "url": "https://github.com/vercel/next-forge",
+      "homepage": "https://www.next-forge.com/",
+      "description": "Production-grade Turborepo template for Next.js apps.",
+      "language": "TypeScript",
       "license": "MIT",
-      "stars": 1188,
-      "forks": 249,
-      "openIssues": 35,
-      "sizeMB": 1.2,
-      "createdAt": "2025-09-27T10:46:19Z",
-      "pushedAt": "2026-12-05T23:38:00Z",
-      "ageDays": 452,
-      "idleDays": 18,
+      "stars": 7824,
+      "forks": 747,
+      "openIssues": 48,
+      "sizeMB": 19.7,
+      "createdAt": "2023-01-02T04:19:54Z",
+      "pushedAt": "2026-12-08T22:38:14Z",
+      "ageDays": 1453,
+      "idleDays": 16,
       "topics": [
-        "desktop-app",
-        "flask",
-        "free",
-        "open-source",
-        "python",
+        "betterstack",
+        "boilerplate",
+        "clerk",
+        "dark-mode",
+        "feature-flags",
+        "neon",
+        "nextjs",
+        "posthog",
+        "prisma",
+        "react",
+        "sentry",
         "seo",
-        "seo-analysis",
-        "web-crawler",
-        "website-auditing"
+        "stripe",
+        "tailwindcss",
+        "typescript"
       ],
       "archived": false,
       "sources": [
         "主题 · seo"
       ],
-      "score": 84,
+      "score": 79,
+      "baseScore": 71,
+      "grade": "A",
+      "dims": [
+        {
+          "key": "license",
+          "label": "许可证",
+          "max": 25,
+          "source": "api",
+          "value": "MIT",
+          "score": 25,
+          "basis": "license.spdx_id = MIT（MIT/Apache 这类，改完能闭源卖）"
+        },
+        {
+          "key": "lang",
+          "label": "上手成本",
+          "max": 20,
+          "source": "api+rule",
+          "value": "TypeScript",
+          "score": 20,
+          "basis": "language = TypeScript → 语言分档 20"
+        },
+        {
+          "key": "demand",
+          "label": "需求真实",
+          "max": 20,
+          "source": "api+rule",
+          "value": "48/7824",
+          "score": 16,
+          "basis": "待处理 48 / 星数 7824 = 0.61%，落在 0.5%–2% → 16；注意 open_issues_count 含 PR"
+        },
+        {
+          "key": "zh",
+          "label": "中文友好",
+          "max": 15,
+          "source": "heuristic",
+          "value": 0,
+          "score": 0,
+          "basis": "描述汉字占比 0% ≤ 15% → +0；README 前 2000 字汉字占比 0% ≤ 8% → +0；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
+        },
+        {
+          "key": "size",
+          "label": "交付轻重",
+          "max": 10,
+          "source": "api+rule",
+          "value": "19.7 MB",
+          "score": 9,
+          "basis": "仓库 19.7 MB，在 5–100 MB 之间 → 线性插值 9（插值是本脚本外推）"
+        },
+        {
+          "key": "fresh",
+          "label": "时效红利",
+          "max": 10,
+          "source": "api+rule",
+          "value": "1453 天",
+          "score": 1,
+          "basis": "建于 1453 天前 ≥ 180 天 → 1（半年前的老项目）"
+        }
+      ],
+      "adjust": {
+        "total": 8,
+        "raw": 8,
+        "clamped": false,
+        "items": [
+          {
+            "label": "垂直行业",
+            "delta": 8,
+            "reason": "命中「seo」：能对上具体行业，买家能直接找到"
+          }
+        ],
+        "note": ""
+      },
+      "readmeFetched": true,
+      "readmeHanRatio": 0,
+      "readmeHead": "▲ / next-forge Production-grade Turborepo template for Next.js apps. Overview next-forge is a production-grade Turborepo template for Next.js apps. It's designed to be a comprehensive starting point for building SaaS applications, providing",
+      "starsDelta": {
+        "value": 0,
+        "sinceDays": 1,
+        "since": "2026-12-24"
+      },
+      "revisit": false,
+      "revisitReason": "",
+      "why": "强项是许可证（25/25），MIT。垂直行业 +8。TypeScript 写的，今晚能跑起来。"
+    },
+    {
+      "fullName": "microsoft/TokenEconomizer",
+      "name": "TokenEconomizer",
+      "owner": "microsoft",
+      "ownerType": "Organization",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "homepage": "",
+      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 9694,
+      "forks": 709,
+      "openIssues": 51,
+      "sizeMB": 7.7,
+      "createdAt": "2026-10-13T04:16:50Z",
+      "pushedAt": "2026-12-18T23:52:36Z",
+      "ageDays": 73,
+      "idleDays": 6,
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "ai-coding",
+        "ai-coding-assistant",
+        "anthropic",
+        "artificial-intelligence",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "coding-agents",
+        "cost-optimization",
+        "cost-reduction",
+        "developer-tools",
+        "github-copilot",
+        "llm",
+        "open-source",
+        "openai",
+        "productivity",
+        "token-optimization"
+      ],
+      "archived": false,
+      "sources": [
+        "主题 · 效率工具"
+      ],
+      "score": 78,
+      "baseScore": 78,
+      "grade": "A",
+      "dims": [
+        {
+          "key": "license",
+          "label": "许可证",
+          "max": 25,
+          "source": "api",
+          "value": "MIT",
+          "score": 25,
+          "basis": "license.spdx_id = MIT（MIT/Apache 这类，改完能闭源卖）"
+        },
+        {
+          "key": "lang",
+          "label": "上手成本",
+          "max": 20,
+          "source": "api+rule",
+          "value": "Python",
+          "score": 20,
+          "basis": "language = Python → 语言分档 20"
+        },
+        {
+          "key": "demand",
+          "label": "需求真实",
+          "max": 20,
+          "source": "api+rule",
+          "value": "51/9694",
+          "score": 16,
+          "basis": "待处理 51 / 星数 9694 = 0.53%，落在 0.5%–2% → 16；注意 open_issues_count 含 PR"
+        },
+        {
+          "key": "zh",
+          "label": "中文友好",
+          "max": 15,
+          "source": "heuristic",
+          "value": 0,
+          "score": 0,
+          "basis": "描述汉字占比 0% ≤ 15% → +0；README 前 2000 字汉字占比 0% ≤ 8% → +0；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
+        },
+        {
+          "key": "size",
+          "label": "交付轻重",
+          "max": 10,
+          "source": "api+rule",
+          "value": "7.7 MB",
+          "score": 10,
+          "basis": "仓库 7.7 MB，在 5–100 MB 之间 → 线性插值 10（插值是本脚本外推）"
+        },
+        {
+          "key": "fresh",
+          "label": "时效红利",
+          "max": 10,
+          "source": "api+rule",
+          "value": "73 天",
+          "score": 7,
+          "basis": "建于 73 天前，在 30–180 天之间 → 线性插值 7（插值是本脚本外推）"
+        }
+      ],
+      "adjust": {
+        "total": 0,
+        "raw": 0,
+        "clamped": false,
+        "items": [],
+        "note": "没有命中任何加减分规则"
+      },
+      "readmeFetched": true,
+      "readmeHanRatio": 0,
+      "readmeHead": "TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents Aaron J. Li 1 , Weijia Xu 2 , Chandan Singh 2 , Zixiao Chen 3 , Jeevana Priya Inala 2 , Charlotte Siska 3 , Acar Tamersoy 3 , Bin Yu 1 , Ion Stoica 1 , Michel Galle",
+      "starsDelta": {
+        "value": 21,
+        "sinceDays": 1,
+        "since": "2026-12-24"
+      },
+      "revisit": false,
+      "revisitReason": "",
+      "why": "强项是许可证（25/25），MIT。Python 写的，今晚能跑起来。"
+    },
+    {
+      "fullName": "learnwithu/mingli-master",
+      "name": "mingli-master",
+      "owner": "learnwithu",
+      "ownerType": "User",
+      "url": "https://github.com/learnwithu/mingli-master",
+      "homepage": "",
+      "description": "紫微斗数命盘解读 skill · 基于 iztro-py 精确排盘，生成可视化命盘 HTML",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 817,
+      "forks": 115,
+      "openIssues": 2,
+      "sizeMB": 20.3,
+      "createdAt": "2026-06-02T08:56:29Z",
+      "pushedAt": "2026-08-15T12:51:17Z",
+      "ageDays": 205,
+      "idleDays": 131,
+      "topics": [
+        "agent-skill",
+        "chinese-astrology",
+        "claude-skill",
+        "fortune-telling",
+        "iztro",
+        "ziwei",
+        "ziwei-doushu"
+      ],
+      "archived": false,
+      "sources": [
+        "关键词 · 命理"
+      ],
+      "score": 78,
       "baseScore": 76,
       "grade": "A",
       "dims": [
@@ -697,94 +940,114 @@
           "label": "需求真实",
           "max": 20,
           "source": "api+rule",
-          "value": "35/1188",
-          "score": 20,
-          "basis": "待处理 35 / 星数 1188 = 2.95% ≥ 2% → 满（真有人在用、在问、在等回复）；注意 open_issues_count 含 PR"
+          "value": "2/817",
+          "score": 6,
+          "basis": "待处理 2 / 星数 817 = 0.24% < 0.5% → 6（星多但没人提问，多是「点个星就走了」，6 为外推值）；注意 open_issues_count 含 PR"
         },
         {
           "key": "zh",
           "label": "中文友好",
           "max": 15,
           "source": "heuristic",
-          "value": 0,
-          "score": 0,
-          "basis": "描述汉字占比 0% ≤ 15% → +0；README 前 2000 字汉字占比 0% ≤ 8% → +0；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
+          "value": 15,
+          "score": 15,
+          "basis": "描述汉字占比 53% > 15% → +8；README 前 2000 字汉字占比 68% > 8% → +7；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
         },
         {
           "key": "size",
           "label": "交付轻重",
           "max": 10,
           "source": "api+rule",
-          "value": "1.2 MB",
-          "score": 10,
-          "basis": "仓库 1.2 MB ≤ 5 MB → 满"
+          "value": "20.3 MB",
+          "score": 9,
+          "basis": "仓库 20.3 MB，在 5–100 MB 之间 → 线性插值 9（插值是本脚本外推）"
         },
         {
           "key": "fresh",
           "label": "时效红利",
           "max": 10,
           "source": "api+rule",
-          "value": "452 天",
+          "value": "205 天",
           "score": 1,
-          "basis": "建于 452 天前 ≥ 180 天 → 1（半年前的老项目）"
+          "basis": "建于 205 天前 ≥ 180 天 → 1（半年前的老项目）"
         }
       ],
       "adjust": {
-        "total": 8,
-        "raw": 8,
+        "total": 2,
+        "raw": 2,
         "clamped": false,
         "items": [
           {
+            "label": "底层框架 / SDK",
+            "delta": -6,
+            "reason": "命中「runtime」：框架、开发工具包、编译器这类底层设施，没有你能插手的那层"
+          },
+          {
             "label": "垂直行业",
             "delta": 8,
-            "reason": "命中「seo」：能对上具体行业，买家能直接找到"
+            "reason": "命中「命理」：能对上具体行业，买家能直接找到"
           }
         ],
         "note": ""
       },
       "readmeFetched": true,
-      "readmeHanRatio": 0,
-      "readmeHead": "LibreCrawl A web-based multi-tenant crawler for SEO analysis and website auditing. Featured sponsor 🌐 Website : librecrawl.com Demo no longer available cause people thought it was a prod environ, it isnt, it was a demo to get a taste befor",
+      "readmeHanRatio": 0.6801,
+      "readmeHead": "命理解读师.skill > *「Elon Musk 的命盘示例」* 输入生辰信息，生成一张精美的紫微斗数可视化命盘解读报告。 融合紫微三合派、中州派和手相互证的方法论。Python 精确排盘，确定性规则引擎判格局，AI 生成有温度的解读，HTML 双主题可视化输出。 效果示例 · 安装 · 使用 · 工作原理 · V2 更新日志 · 仓库结构 效果示例 输入生辰信息后，命理解读师自动排盘并生成可视化命盘。以马斯克的命盘为例： > 「天机太阴坐命寅宫——这个组合的核心词是：用脑",
       "starsDelta": {
-        "value": 5,
+        "value": 0,
         "sinceDays": 1,
-        "since": "2026-12-23"
+        "since": "2026-12-24"
       },
       "revisit": false,
       "revisitReason": "",
-      "why": "强项是许可证（25/25），MIT。垂直行业 +8。Python 写的，今晚能跑起来。"
+      "why": "强项是许可证（25/25），MIT。底层框架 / SDK +-6，垂直行业 +8。Python 写的，今晚能跑起来。"
     },
     {
-      "fullName": "CoderWanFeng/python-office",
-      "name": "python-office",
-      "owner": "CoderWanFeng",
-      "ownerType": "User",
-      "url": "https://github.com/CoderWanFeng/python-office",
-      "homepage": "https://www.python-office.com",
-      "description": "pip install python-office 自动化办公专用库",
-      "language": "Python",
+      "fullName": "Zen-Labs-Corp/hatamoto",
+      "name": "hatamoto",
+      "owner": "Zen-Labs-Corp",
+      "ownerType": "Organization",
+      "url": "https://github.com/Zen-Labs-Corp/hatamoto",
+      "homepage": "https://hatamoto.dev",
+      "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+      "language": "Go",
       "license": "Apache-2.0",
-      "stars": 1383,
-      "forks": 317,
-      "openIssues": 34,
-      "sizeMB": 22.4,
-      "createdAt": "2022-04-22T09:09:45Z",
-      "pushedAt": "2026-12-24T05:40:45Z",
-      "ageDays": 1706,
+      "stars": 2439,
+      "forks": 1040,
+      "openIssues": 88,
+      "sizeMB": 47.3,
+      "createdAt": "2026-10-27T03:50:28Z",
+      "pushedAt": "2026-12-25T07:12:38Z",
+      "ageDays": 59,
       "idleDays": 0,
       "topics": [
-        "office",
-        "pip",
-        "pypi",
-        "python",
-        "weixin"
+        "aeo",
+        "api",
+        "cms",
+        "extism",
+        "geo",
+        "go",
+        "golang",
+        "headless-cms",
+        "htmx",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "postgres",
+        "sdk",
+        "self-hosted",
+        "seo",
+        "wasm",
+        "wazero",
+        "webassembly",
+        "wordpress-alternative"
       ],
       "archived": false,
       "sources": [
-        "主题 · 微信生态"
+        "主题 · seo"
       ],
-      "score": 83,
-      "baseScore": 83,
+      "score": 77,
+      "baseScore": 75,
       "grade": "A",
       "dims": [
         {
@@ -801,274 +1064,83 @@
           "label": "上手成本",
           "max": 20,
           "source": "api+rule",
-          "value": "Python",
-          "score": 20,
-          "basis": "language = Python → 语言分档 20"
+          "value": "Go",
+          "score": 16,
+          "basis": "language = Go → 语言分档 16"
         },
         {
           "key": "demand",
           "label": "需求真实",
           "max": 20,
           "source": "api+rule",
-          "value": "34/1383",
+          "value": "88/2439",
           "score": 20,
-          "basis": "待处理 34 / 星数 1383 = 2.46% ≥ 2% → 满（真有人在用、在问、在等回复）；注意 open_issues_count 含 PR"
+          "basis": "待处理 88 / 星数 2439 = 3.61% ≥ 2% → 满（真有人在用、在问、在等回复）；注意 open_issues_count 含 PR"
         },
         {
           "key": "zh",
           "label": "中文友好",
           "max": 15,
           "source": "heuristic",
-          "value": 8,
+          "value": 0,
+          "score": 0,
+          "basis": "描述汉字占比 0% ≤ 15% → +0；README 前 2000 字汉字占比 0% ≤ 8% → +0；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
+        },
+        {
+          "key": "size",
+          "label": "交付轻重",
+          "max": 10,
+          "source": "api+rule",
+          "value": "47.3 MB",
+          "score": 6,
+          "basis": "仓库 47.3 MB，在 5–100 MB 之间 → 线性插值 6（插值是本脚本外推）"
+        },
+        {
+          "key": "fresh",
+          "label": "时效红利",
+          "max": 10,
+          "source": "api+rule",
+          "value": "59 天",
           "score": 8,
-          "basis": "描述汉字占比 26% > 15% → +8；README 前 2000 字汉字占比 0% ≤ 8% → +0；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
-        },
-        {
-          "key": "size",
-          "label": "交付轻重",
-          "max": 10,
-          "source": "api+rule",
-          "value": "22.4 MB",
-          "score": 9,
-          "basis": "仓库 22.4 MB，在 5–100 MB 之间 → 线性插值 9（插值是本脚本外推）"
-        },
-        {
-          "key": "fresh",
-          "label": "时效红利",
-          "max": 10,
-          "source": "api+rule",
-          "value": "1706 天",
-          "score": 1,
-          "basis": "建于 1706 天前 ≥ 180 天 → 1（半年前的老项目）"
+          "basis": "建于 59 天前，在 30–180 天之间 → 线性插值 8（插值是本脚本外推）"
         }
       ],
       "adjust": {
-        "total": 0,
-        "raw": 0,
+        "total": 2,
+        "raw": 2,
         "clamped": false,
-        "items": [],
-        "note": "没有命中任何加减分规则"
-      },
-      "readmeFetched": true,
-      "readmeHanRatio": 0.0037,
-      "readmeHead": "中文 · 中文文档 · Wiki · English python-office 🚀 Office automation, one line of code at a time 86 ready-to-use Skills covering PDF, Word, Excel, PPT, Email, WeChat, Images, Video and more ⚡ TL;DR > python-office is the most popular Python office",
-      "starsDelta": {
-        "value": 11,
-        "sinceDays": 43,
-        "since": "2026-11-11"
-      },
-      "revisit": false,
-      "revisitReason": "",
-      "why": "强项是许可证（25/25），Apache-2.0。Python 写的，今晚能跑起来。"
-    },
-    {
-      "fullName": "baidu/Unlimited-SVG",
-      "name": "Unlimited-SVG",
-      "owner": "baidu",
-      "ownerType": "Organization",
-      "url": "https://github.com/baidu/Unlimited-SVG",
-      "homepage": "",
-      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-      "language": "Python",
-      "license": "MIT",
-      "stars": 6051,
-      "forks": 500,
-      "openIssues": 35,
-      "sizeMB": 10.1,
-      "createdAt": "2026-11-25T03:33:15Z",
-      "pushedAt": "2026-12-16T06:53:11Z",
-      "ageDays": 29,
-      "idleDays": 8,
-      "topics": [],
-      "archived": false,
-      "sources": [
-        "近 30 天新建"
-      ],
-      "score": 81,
-      "baseScore": 81,
-      "grade": "A",
-      "dims": [
-        {
-          "key": "license",
-          "label": "许可证",
-          "max": 25,
-          "source": "api",
-          "value": "MIT",
-          "score": 25,
-          "basis": "license.spdx_id = MIT（MIT/Apache 这类，改完能闭源卖）"
-        },
-        {
-          "key": "lang",
-          "label": "上手成本",
-          "max": 20,
-          "source": "api+rule",
-          "value": "Python",
-          "score": 20,
-          "basis": "language = Python → 语言分档 20"
-        },
-        {
-          "key": "demand",
-          "label": "需求真实",
-          "max": 20,
-          "source": "api+rule",
-          "value": "35/6051",
-          "score": 16,
-          "basis": "待处理 35 / 星数 6051 = 0.58%，落在 0.5%–2% → 16；注意 open_issues_count 含 PR"
-        },
-        {
-          "key": "zh",
-          "label": "中文友好",
-          "max": 15,
-          "source": "heuristic",
-          "value": 0,
-          "score": 0,
-          "basis": "描述汉字占比 0% ≤ 15% → +0；README 前 2000 字汉字占比 0% ≤ 8% → +0；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
-        },
-        {
-          "key": "size",
-          "label": "交付轻重",
-          "max": 10,
-          "source": "api+rule",
-          "value": "10.1 MB",
-          "score": 10,
-          "basis": "仓库 10.1 MB，在 5–100 MB 之间 → 线性插值 10（插值是本脚本外推）"
-        },
-        {
-          "key": "fresh",
-          "label": "时效红利",
-          "max": 10,
-          "source": "api+rule",
-          "value": "29 天",
-          "score": 10,
-          "basis": "建于 29 天前 ≤ 30 天 → 满"
-        }
-      ],
-      "adjust": {
-        "total": 0,
-        "raw": 0,
-        "clamped": false,
-        "items": [],
-        "note": "没有命中任何加减分规则"
+        "items": [
+          {
+            "label": "底层框架 / SDK",
+            "delta": -6,
+            "reason": "命中「sdk」：框架、开发工具包、编译器这类底层设施，没有你能插手的那层"
+          },
+          {
+            "label": "垂直行业",
+            "delta": 8,
+            "reason": "命中「seo」：能对上具体行业，买家能直接找到"
+          }
+        ],
+        "note": ""
       },
       "readmeFetched": true,
       "readmeHanRatio": 0,
-      "readmeHead": "&emsp; Unlimited SVG Works Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything. Release - [2026/12/16] 📊 We introduce Unlimited SVG Bench , an image-to-SVG benchmark featuring 500 images across 15 categories , 22,",
+      "readmeHead": "Hatamoto Stand close. Serve well. The batteries-included CMS for the agentic era: builder, content types, localization, SEO, caching, forms, comments, redirects, AI analytics, auto linking, schema, a media library, a REST API and MCP in one",
       "starsDelta": {
-        "value": 46,
+        "value": 40,
         "sinceDays": 1,
-        "since": "2026-12-23"
+        "since": "2026-12-24"
       },
       "revisit": false,
       "revisitReason": "",
-      "why": "强项是许可证（25/25），MIT。Python 写的，今晚能跑起来。"
-    },
-    {
-      "fullName": "cloudspannerecosystem/spannercg",
-      "name": "spannercg",
-      "owner": "cloudspannerecosystem",
-      "ownerType": "Organization",
-      "url": "https://github.com/cloudspannerecosystem/spannercg",
-      "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
-      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
-      "language": "TypeScript",
-      "license": "MIT",
-      "stars": 3300,
-      "forks": 161,
-      "openIssues": 43,
-      "sizeMB": 11.8,
-      "createdAt": "2026-11-30T18:29:29Z",
-      "pushedAt": "2026-12-23T23:48:36Z",
-      "ageDays": 23,
-      "idleDays": 0,
-      "topics": [
-        "code-graph",
-        "code-graphs",
-        "spanner-graph"
-      ],
-      "archived": false,
-      "sources": [
-        "近 30 天新建"
-      ],
-      "score": 80,
-      "baseScore": 80,
-      "grade": "A",
-      "dims": [
-        {
-          "key": "license",
-          "label": "许可证",
-          "max": 25,
-          "source": "api",
-          "value": "MIT",
-          "score": 25,
-          "basis": "license.spdx_id = MIT（MIT/Apache 这类，改完能闭源卖）"
-        },
-        {
-          "key": "lang",
-          "label": "上手成本",
-          "max": 20,
-          "source": "api+rule",
-          "value": "TypeScript",
-          "score": 20,
-          "basis": "language = TypeScript → 语言分档 20"
-        },
-        {
-          "key": "demand",
-          "label": "需求真实",
-          "max": 20,
-          "source": "api+rule",
-          "value": "43/3300",
-          "score": 16,
-          "basis": "待处理 43 / 星数 3300 = 1.30%，落在 0.5%–2% → 16；注意 open_issues_count 含 PR"
-        },
-        {
-          "key": "zh",
-          "label": "中文友好",
-          "max": 15,
-          "source": "heuristic",
-          "value": 0,
-          "score": 0,
-          "basis": "描述汉字占比 0% ≤ 15% → +0；README 前 2000 字汉字占比 0% ≤ 8% → +0；（汉字占比是文本统计，不等于「真的有中文文档质量」——启发式）"
-        },
-        {
-          "key": "size",
-          "label": "交付轻重",
-          "max": 10,
-          "source": "api+rule",
-          "value": "11.8 MB",
-          "score": 9,
-          "basis": "仓库 11.8 MB，在 5–100 MB 之间 → 线性插值 9（插值是本脚本外推）"
-        },
-        {
-          "key": "fresh",
-          "label": "时效红利",
-          "max": 10,
-          "source": "api+rule",
-          "value": "23 天",
-          "score": 10,
-          "basis": "建于 23 天前 ≤ 30 天 → 满"
-        }
-      ],
-      "adjust": {
-        "total": 0,
-        "raw": 0,
-        "clamped": false,
-        "items": [],
-        "note": "没有命中任何加减分规则"
-      },
-      "readmeFetched": true,
-      "readmeHanRatio": 0,
-      "readmeHead": "SpannerCG One shared code graph for your whole team, served from Google Cloud Spanner. The platform team indexes each repo once and publishes its graph to a shared Spanner instance. Every engineer's AI agent then reads that same graph: no l",
-      "starsDelta": null,
-      "revisit": false,
-      "revisitReason": "",
-      "why": "强项是许可证（25/25），MIT。TypeScript 写的，今晚能跑起来。"
+      "why": "强项是许可证（25/25），Apache-2.0。底层框架 / SDK +-6，垂直行业 +8。"
     }
   ],
   "rejected": [
     {
       "fullName": "doorlessai/explainer-video",
       "url": "https://github.com/doorlessai/explainer-video",
-      "stars": 5923,
+      "stars": 6251,
       "language": "HTML",
       "score": 59,
       "grade": "C",
@@ -1079,7 +1151,7 @@
     {
       "fullName": "yt-dlp/yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
-      "stars": 217886,
+      "stars": 218185,
       "language": "Python",
       "score": 59,
       "grade": "C",
@@ -1090,7 +1162,18 @@
     {
       "fullName": "mem0ai/mem0",
       "url": "https://github.com/mem0ai/mem0",
-      "stars": 70909,
+      "stars": 70960,
+      "language": "Python",
+      "score": 59,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（59 分，C 级）"
+    },
+    {
+      "fullName": "zhayujie/CowAgent",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "stars": 48495,
       "language": "Python",
       "score": 59,
       "grade": "C",
@@ -1121,6 +1204,17 @@
       "summary": "分数不够（59 分，C 级）"
     },
     {
+      "fullName": "jundizhou/easy-stock",
+      "url": "https://github.com/jundizhou/easy-stock",
+      "stars": 2163,
+      "language": "Go",
+      "score": 59,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（59 分，C 级）"
+    },
+    {
       "fullName": "actiontech/sqle",
       "url": "https://github.com/actiontech/sqle",
       "stars": 1502,
@@ -1134,7 +1228,7 @@
     {
       "fullName": "hhszzzz/taibu",
       "url": "https://github.com/hhszzzz/taibu",
-      "stars": 878,
+      "stars": 879,
       "language": "TypeScript",
       "score": 59,
       "grade": "C",
@@ -1145,7 +1239,7 @@
     {
       "fullName": "huginn/huginn",
       "url": "https://github.com/huginn/huginn",
-      "stars": 50886,
+      "stars": 50903,
       "language": "Ruby",
       "score": 59,
       "grade": "C",
@@ -1167,7 +1261,7 @@
     {
       "fullName": "scriptscat/scriptcat",
       "url": "https://github.com/scriptscat/scriptcat",
-      "stars": 6152,
+      "stars": 6160,
       "language": "TypeScript",
       "score": 59,
       "grade": "C",
@@ -1178,7 +1272,7 @@
     {
       "fullName": "polywock/globalSpeed",
       "url": "https://github.com/polywock/globalSpeed",
-      "stars": 2917,
+      "stars": 2920,
       "language": "TypeScript",
       "score": 59,
       "grade": "C",
@@ -1189,7 +1283,7 @@
     {
       "fullName": "liusheng22/export-wechat-emoji",
       "url": "https://github.com/liusheng22/export-wechat-emoji",
-      "stars": 171,
+      "stars": 173,
       "language": "Rust",
       "score": 59,
       "grade": "C",
@@ -1211,7 +1305,7 @@
     {
       "fullName": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "stars": 3444,
+      "stars": 3442,
       "language": "Python",
       "score": 58,
       "grade": "C",
@@ -1222,7 +1316,7 @@
     {
       "fullName": "storytold/photocraft",
       "url": "https://github.com/storytold/photocraft",
-      "stars": 85767,
+      "stars": 85887,
       "language": "Rust",
       "score": 58,
       "grade": "C",
@@ -1233,7 +1327,7 @@
     {
       "fullName": "storytold/pdfcraft",
       "url": "https://github.com/storytold/pdfcraft",
-      "stars": 24343,
+      "stars": 24403,
       "language": "Rust",
       "score": 58,
       "grade": "C",
@@ -1244,7 +1338,7 @@
     {
       "fullName": "tangency-labs/solidcraft",
       "url": "https://github.com/tangency-labs/solidcraft",
-      "stars": 22796,
+      "stars": 22895,
       "language": "Rust",
       "score": 58,
       "grade": "C",
@@ -1255,7 +1349,7 @@
     {
       "fullName": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 356442,
+      "stars": 357114,
       "language": "Shell",
       "score": 58,
       "grade": "C",
@@ -1266,7 +1360,7 @@
     {
       "fullName": "msitarzewski/agency-agents",
       "url": "https://github.com/msitarzewski/agency-agents",
-      "stars": 177652,
+      "stars": 177921,
       "language": "Shell",
       "score": 58,
       "grade": "C",
@@ -1277,7 +1371,7 @@
     {
       "fullName": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "stars": 159977,
+      "stars": 159991,
       "language": "JavaScript",
       "score": 58,
       "grade": "C",
@@ -1288,7 +1382,7 @@
     {
       "fullName": "every-app/open-seo",
       "url": "https://github.com/every-app/open-seo",
-      "stars": 31319,
+      "stars": 31395,
       "language": "TypeScript",
       "score": 58,
       "grade": "C",
@@ -1299,7 +1393,7 @@
     {
       "fullName": "rowboatlabs/rowboat",
       "url": "https://github.com/rowboatlabs/rowboat",
-      "stars": 18404,
+      "stars": 18406,
       "language": "TypeScript",
       "score": 58,
       "grade": "C",
@@ -1310,7 +1404,7 @@
     {
       "fullName": "YishenTu/claudian",
       "url": "https://github.com/YishenTu/claudian",
-      "stars": 16369,
+      "stars": 16375,
       "language": "TypeScript",
       "score": 58,
       "grade": "C",
@@ -1332,18 +1426,7 @@
     {
       "fullName": "china-testing/bazi",
       "url": "https://github.com/china-testing/bazi",
-      "stars": 1647,
-      "language": "Python",
-      "score": 58,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（58 分，C 级）"
-    },
-    {
-      "fullName": "assafelovic/gpt-researcher",
-      "url": "https://github.com/assafelovic/gpt-researcher",
-      "stars": 31311,
+      "stars": 1648,
       "language": "Python",
       "score": 58,
       "grade": "C",
@@ -1354,7 +1437,7 @@
     {
       "fullName": "hashicorp/vagrant",
       "url": "https://github.com/hashicorp/vagrant",
-      "stars": 27251,
+      "stars": 27248,
       "language": "Ruby",
       "score": 58,
       "grade": "C",
@@ -1365,19 +1448,8 @@
     {
       "fullName": "triggerdotdev/trigger.dev",
       "url": "https://github.com/triggerdotdev/trigger.dev",
-      "stars": 17011,
+      "stars": 17013,
       "language": "TypeScript",
-      "score": 58,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（58 分，C 级）"
-    },
-    {
-      "fullName": "wangzan101/Mika",
-      "url": "https://github.com/wangzan101/Mika",
-      "stars": 12078,
-      "language": "Kotlin",
       "score": 58,
       "grade": "C",
       "reason": "low-score",
@@ -1387,7 +1459,7 @@
     {
       "fullName": "wechatsync/Wechatsync",
       "url": "https://github.com/wechatsync/Wechatsync",
-      "stars": 6792,
+      "stars": 6794,
       "language": "TypeScript",
       "score": 58,
       "grade": "C",
@@ -1398,7 +1470,7 @@
     {
       "fullName": "code-charity/youtube",
       "url": "https://github.com/code-charity/youtube",
-      "stars": 4737,
+      "stars": 4741,
       "language": "JavaScript",
       "score": 58,
       "grade": "C",
@@ -1409,7 +1481,7 @@
     {
       "fullName": "wasp-lang/open-saas",
       "url": "https://github.com/wasp-lang/open-saas",
-      "stars": 16644,
+      "stars": 16647,
       "language": "TypeScript",
       "score": 58,
       "grade": "C",
@@ -1420,7 +1492,7 @@
     {
       "fullName": "archtechx/tenancy",
       "url": "https://github.com/archtechx/tenancy",
-      "stars": 4463,
+      "stars": 4464,
       "language": "PHP",
       "score": 58,
       "grade": "C",
@@ -1451,20 +1523,9 @@
       "summary": "分数不够（58 分，C 级）"
     },
     {
-      "fullName": "soyenriquerocha/the-architect",
-      "url": "https://github.com/soyenriquerocha/the-architect",
-      "stars": 609,
-      "language": "无",
-      "score": 58,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（58 分，C 级）"
-    },
-    {
       "fullName": "sparklemotion/mechanize",
       "url": "https://github.com/sparklemotion/mechanize",
-      "stars": 4440,
+      "stars": 4441,
       "language": "Ruby",
       "score": 58,
       "grade": "C",
@@ -1486,7 +1547,7 @@
     {
       "fullName": "alpkeskin/rota",
       "url": "https://github.com/alpkeskin/rota",
-      "stars": 786,
+      "stars": 787,
       "language": "Go",
       "score": 58,
       "grade": "C",
@@ -1497,7 +1558,7 @@
     {
       "fullName": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "stars": 10138,
+      "stars": 10307,
       "language": "Rust",
       "score": 57,
       "grade": "C",
@@ -1508,7 +1569,7 @@
     {
       "fullName": "stencil-hq/tern",
       "url": "https://github.com/stencil-hq/tern",
-      "stars": 3082,
+      "stars": 3226,
       "language": "Rust",
       "score": 57,
       "grade": "C",
@@ -1519,7 +1580,7 @@
     {
       "fullName": "petergpt/cpp-3d-styles",
       "url": "https://github.com/petergpt/cpp-3d-styles",
-      "stars": 2881,
+      "stars": 2941,
       "language": "C++",
       "score": 57,
       "grade": "C",
@@ -1528,21 +1589,10 @@
       "summary": "分数不够（57 分，C 级）"
     },
     {
-      "fullName": "KnifeLemon/Filee",
-      "url": "https://github.com/KnifeLemon/Filee",
-      "stars": 38948,
-      "language": "C#",
-      "score": 57,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（57 分，C 级）"
-    },
-    {
-      "fullName": "heydamir/unslop",
-      "url": "https://github.com/heydamir/unslop",
-      "stars": 33357,
-      "language": "JavaScript",
+      "fullName": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "stars": 2833,
+      "language": "Rust",
       "score": 57,
       "grade": "C",
       "reason": "low-score",
@@ -1552,7 +1602,7 @@
     {
       "fullName": "amosblomqvist/learnharness",
       "url": "https://github.com/amosblomqvist/learnharness",
-      "stars": 19054,
+      "stars": 19155,
       "language": "TypeScript",
       "score": 57,
       "grade": "C",
@@ -1563,19 +1613,8 @@
     {
       "fullName": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 327593,
+      "stars": 328340,
       "language": "JavaScript",
-      "score": 57,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（57 分，C 级）"
-    },
-    {
-      "fullName": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 87180,
-      "language": "Python",
       "score": 57,
       "grade": "C",
       "reason": "low-score",
@@ -1585,7 +1624,7 @@
     {
       "fullName": "iannuttall/seo",
       "url": "https://github.com/iannuttall/seo",
-      "stars": 697,
+      "stars": 699,
       "language": "无",
       "score": 57,
       "grade": "C",
@@ -1596,8 +1635,30 @@
     {
       "fullName": "allinssl/allinssl",
       "url": "https://github.com/allinssl/allinssl",
-      "stars": 3646,
+      "stars": 3647,
       "language": "TypeScript",
+      "score": 57,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（57 分，C 级）"
+    },
+    {
+      "fullName": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars": 87438,
+      "language": "Python",
+      "score": 57,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（57 分，C 级）"
+    },
+    {
+      "fullName": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "stars": 12131,
+      "language": "Kotlin",
       "score": 57,
       "grade": "C",
       "reason": "low-score",
@@ -1607,7 +1668,7 @@
     {
       "fullName": "nextai-translator/nextai-translator",
       "url": "https://github.com/nextai-translator/nextai-translator",
-      "stars": 25137,
+      "stars": 25143,
       "language": "TypeScript",
       "score": 57,
       "grade": "C",
@@ -1618,7 +1679,7 @@
     {
       "fullName": "floccusaddon/floccus",
       "url": "https://github.com/floccusaddon/floccus",
-      "stars": 8849,
+      "stars": 8854,
       "language": "JavaScript",
       "score": 57,
       "grade": "C",
@@ -1638,10 +1699,21 @@
       "summary": "分数不够（57 分，C 级）"
     },
     {
-      "fullName": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "stars": 7752,
-      "language": "Python",
+      "fullName": "KnifeLemon/Filee",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "stars": 39235,
+      "language": "C#",
+      "score": 56,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（56 分，C 级）"
+    },
+    {
+      "fullName": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "stars": 33648,
+      "language": "JavaScript",
       "score": 56,
       "grade": "C",
       "reason": "low-score",
@@ -1651,7 +1723,7 @@
     {
       "fullName": "gelenmedya/rustyfiles",
       "url": "https://github.com/gelenmedya/rustyfiles",
-      "stars": 20239,
+      "stars": 21198,
       "language": "Rust",
       "score": 56,
       "grade": "C",
@@ -1662,7 +1734,7 @@
     {
       "fullName": "react/react",
       "url": "https://github.com/react/react",
-      "stars": 251499,
+      "stars": 251568,
       "language": "JavaScript",
       "score": 56,
       "grade": "C",
@@ -1673,7 +1745,7 @@
     {
       "fullName": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
-      "stars": 208891,
+      "stars": 211870,
       "language": "TypeScript",
       "score": 56,
       "grade": "C",
@@ -1684,8 +1756,19 @@
     {
       "fullName": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
-      "stars": 191237,
+      "stars": 191329,
       "language": "Go",
+      "score": 56,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（56 分，C 级）"
+    },
+    {
+      "fullName": "farion1231/cc-switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "stars": 163916,
+      "language": "Rust",
       "score": 56,
       "grade": "C",
       "reason": "low-score",
@@ -1695,7 +1778,7 @@
     {
       "fullName": "langflow-ai/langflow",
       "url": "https://github.com/langflow-ai/langflow",
-      "stars": 157464,
+      "stars": 157486,
       "language": "Python",
       "score": 56,
       "grade": "C",
@@ -1706,7 +1789,7 @@
     {
       "fullName": "google-gemini/gemini-cli",
       "url": "https://github.com/google-gemini/gemini-cli",
-      "stars": 110217,
+      "stars": 110244,
       "language": "TypeScript",
       "score": 56,
       "grade": "C",
@@ -1717,7 +1800,7 @@
     {
       "fullName": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": 95973,
+      "stars": 96217,
       "language": "TypeScript",
       "score": 56,
       "grade": "C",
@@ -1728,7 +1811,7 @@
     {
       "fullName": "HKUDS/DeepTutor",
       "url": "https://github.com/HKUDS/DeepTutor",
-      "stars": 68972,
+      "stars": 69138,
       "language": "Python",
       "score": 56,
       "grade": "C",
@@ -1739,7 +1822,7 @@
     {
       "fullName": "crewAIInc/crewAI",
       "url": "https://github.com/crewAIInc/crewAI",
-      "stars": 62200,
+      "stars": 62234,
       "language": "Python",
       "score": 56,
       "grade": "C",
@@ -1750,7 +1833,7 @@
     {
       "fullName": "LibreChat-AI/LibreChat",
       "url": "https://github.com/LibreChat-AI/LibreChat",
-      "stars": 48553,
+      "stars": 48587,
       "language": "TypeScript",
       "score": 56,
       "grade": "C",
@@ -1761,7 +1844,7 @@
     {
       "fullName": "career-ops-hq/career-ops",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "stars": 90346,
+      "stars": 90529,
       "language": "JavaScript",
       "score": 56,
       "grade": "C",
@@ -1772,7 +1855,7 @@
     {
       "fullName": "headroomlabs-ai/headroom",
       "url": "https://github.com/headroomlabs-ai/headroom",
-      "stars": 82529,
+      "stars": 82563,
       "language": "Python",
       "score": 56,
       "grade": "C",
@@ -1783,19 +1866,8 @@
     {
       "fullName": "Illyism/seo-skills",
       "url": "https://github.com/Illyism/seo-skills",
-      "stars": 2685,
+      "stars": 2694,
       "language": "无",
-      "score": 56,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（56 分，C 级）"
-    },
-    {
-      "fullName": "InukaAsith/TwinDesk",
-      "url": "https://github.com/InukaAsith/TwinDesk",
-      "stars": 7683,
-      "language": "JavaScript",
       "score": 56,
       "grade": "C",
       "reason": "low-score",
@@ -1816,19 +1888,8 @@
     {
       "fullName": "WangWeiqiang-UCAS/E-commerce-Smart-Agent",
       "url": "https://github.com/WangWeiqiang-UCAS/E-commerce-Smart-Agent",
-      "stars": 173,
+      "stars": 174,
       "language": "Java",
-      "score": 56,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（56 分，C 级）"
-    },
-    {
-      "fullName": "eyuputku57-ops/coregold-usdt-vcc-cross-border-ads-facebook-tiktok-billing-guide",
-      "url": "https://github.com/eyuputku57-ops/coregold-usdt-vcc-cross-border-ads-facebook-tiktok-billing-guide",
-      "stars": 105,
-      "language": "无",
       "score": 56,
       "grade": "C",
       "reason": "low-score",
@@ -1838,7 +1899,7 @@
     {
       "fullName": "appsmithorg/appsmith",
       "url": "https://github.com/appsmithorg/appsmith",
-      "stars": 41401,
+      "stars": 41405,
       "language": "TypeScript",
       "score": 56,
       "grade": "C",
@@ -1849,7 +1910,7 @@
     {
       "fullName": "kestra-io/kestra",
       "url": "https://github.com/kestra-io/kestra",
-      "stars": 30583,
+      "stars": 30600,
       "language": "Java",
       "score": 56,
       "grade": "C",
@@ -1860,7 +1921,7 @@
     {
       "fullName": "simstudioai/sim",
       "url": "https://github.com/simstudioai/sim",
-      "stars": 30360,
+      "stars": 30368,
       "language": "TypeScript",
       "score": 56,
       "grade": "C",
@@ -1882,7 +1943,7 @@
     {
       "fullName": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
       "url": "https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies",
-      "stars": 4302,
+      "stars": 4301,
       "language": "JavaScript",
       "score": 56,
       "grade": "C",
@@ -1893,7 +1954,7 @@
     {
       "fullName": "mofan6/Moect",
       "url": "https://github.com/mofan6/Moect",
-      "stars": 2642,
+      "stars": 2685,
       "language": "Python",
       "score": 56,
       "grade": "C",
@@ -1904,7 +1965,7 @@
     {
       "fullName": "gocolly/colly",
       "url": "https://github.com/gocolly/colly",
-      "stars": 25620,
+      "stars": 25621,
       "language": "Go",
       "score": 56,
       "grade": "C",
@@ -1915,7 +1976,7 @@
     {
       "fullName": "1broseidon/ketch",
       "url": "https://github.com/1broseidon/ketch",
-      "stars": 793,
+      "stars": 794,
       "language": "Go",
       "score": 56,
       "grade": "C",
@@ -1926,7 +1987,7 @@
     {
       "fullName": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "stars": 18199,
+      "stars": 18315,
       "language": "Rust",
       "score": 55,
       "grade": "C",
@@ -1937,7 +1998,7 @@
     {
       "fullName": "D4Vinci/Scrapling",
       "url": "https://github.com/D4Vinci/Scrapling",
-      "stars": 110422,
+      "stars": 110505,
       "language": "Python",
       "score": 55,
       "grade": "C",
@@ -1948,7 +2009,7 @@
     {
       "fullName": "sansan0/TrendRadar",
       "url": "https://github.com/sansan0/TrendRadar",
-      "stars": 64733,
+      "stars": 64775,
       "language": "TypeScript",
       "score": 55,
       "grade": "C",
@@ -1959,7 +2020,7 @@
     {
       "fullName": "nowork-studio/notfair-plugin",
       "url": "https://github.com/nowork-studio/notfair-plugin",
-      "stars": 4437,
+      "stars": 4441,
       "language": "无",
       "score": 55,
       "grade": "C",
@@ -1970,7 +2031,7 @@
     {
       "fullName": "indranilbanerjee/digital-marketing-pro",
       "url": "https://github.com/indranilbanerjee/digital-marketing-pro",
-      "stars": 1045,
+      "stars": 1048,
       "language": "Python",
       "score": 55,
       "grade": "C",
@@ -1981,8 +2042,19 @@
     {
       "fullName": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 90980,
+      "stars": 91092,
       "language": "Rust",
+      "score": 55,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（55 分，C 级）"
+    },
+    {
+      "fullName": "InukaAsith/TwinDesk",
+      "url": "https://github.com/InukaAsith/TwinDesk",
+      "stars": 7794,
+      "language": "JavaScript",
       "score": 55,
       "grade": "C",
       "reason": "low-score",
@@ -1992,7 +2064,7 @@
     {
       "fullName": "ajayyy/SponsorBlock",
       "url": "https://github.com/ajayyy/SponsorBlock",
-      "stars": 14420,
+      "stars": 14421,
       "language": "TypeScript",
       "score": 55,
       "grade": "C",
@@ -2014,7 +2086,7 @@
     {
       "fullName": "autoscrape-labs/pydoll",
       "url": "https://github.com/autoscrape-labs/pydoll",
-      "stars": 7185,
+      "stars": 7186,
       "language": "Python",
       "score": 55,
       "grade": "C",
@@ -2025,8 +2097,19 @@
     {
       "fullName": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "stars": 20165,
+      "stars": 20790,
       "language": "C++",
+      "score": 54,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（54 分，C 级）"
+    },
+    {
+      "fullName": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 4044,
+      "language": "TypeScript",
       "score": 54,
       "grade": "C",
       "reason": "low-score",
@@ -2036,7 +2119,7 @@
     {
       "fullName": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stars": 73357,
+      "stars": 75952,
       "language": "Dart",
       "score": 54,
       "grade": "C",
@@ -2047,7 +2130,7 @@
     {
       "fullName": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "stars": 509224,
+      "stars": 510216,
       "language": "TypeScript",
       "score": 54,
       "grade": "C",
@@ -2058,7 +2141,7 @@
     {
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 168877,
+      "stars": 170633,
       "language": "Python",
       "score": 54,
       "grade": "C",
@@ -2069,7 +2152,7 @@
     {
       "fullName": "Genymobile/scrcpy",
       "url": "https://github.com/Genymobile/scrcpy",
-      "stars": 159000,
+      "stars": 159091,
       "language": "C",
       "score": 54,
       "grade": "C",
@@ -2080,7 +2163,7 @@
     {
       "fullName": "garrytan/gstack",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 145586,
+      "stars": 145709,
       "language": "TypeScript",
       "score": 54,
       "grade": "C",
@@ -2091,7 +2174,7 @@
     {
       "fullName": "Leonxlnx/taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",
-      "stars": 133040,
+      "stars": 133359,
       "language": "JavaScript",
       "score": 54,
       "grade": "C",
@@ -2102,8 +2185,19 @@
     {
       "fullName": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
-      "stars": 113766,
+      "stars": 113962,
       "language": "JavaScript",
+      "score": 54,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（54 分，C 级）"
+    },
+    {
+      "fullName": "unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "stars": 89396,
+      "language": "Python",
       "score": 54,
       "grade": "C",
       "reason": "low-score",
@@ -2113,7 +2207,7 @@
     {
       "fullName": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 84022,
+      "stars": 84088,
       "language": "Python",
       "score": 54,
       "grade": "C",
@@ -2124,7 +2218,7 @@
     {
       "fullName": "ankurmans/caldrin-search-oss",
       "url": "https://github.com/ankurmans/caldrin-search-oss",
-      "stars": 943,
+      "stars": 941,
       "language": "TypeScript",
       "score": 54,
       "grade": "C",
@@ -2135,7 +2229,7 @@
     {
       "fullName": "sxyazi/yazi",
       "url": "https://github.com/sxyazi/yazi",
-      "stars": 44285,
+      "stars": 44308,
       "language": "Rust",
       "score": 54,
       "grade": "C",
@@ -2146,7 +2240,7 @@
     {
       "fullName": "zeasin/qihang-erp-open",
       "url": "https://github.com/zeasin/qihang-erp-open",
-      "stars": 346,
+      "stars": 347,
       "language": "Java",
       "score": 54,
       "grade": "C",
@@ -2157,7 +2251,7 @@
     {
       "fullName": "feder-cr/Jobs_Applier_AI_Agent",
       "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
-      "stars": 32944,
+      "stars": 32950,
       "language": "Python",
       "score": 54,
       "grade": "C",
@@ -2168,7 +2262,7 @@
     {
       "fullName": "crxjs/chrome-extension-tools",
       "url": "https://github.com/crxjs/chrome-extension-tools",
-      "stars": 4188,
+      "stars": 4189,
       "language": "TypeScript",
       "score": 54,
       "grade": "C",
@@ -2179,19 +2273,8 @@
     {
       "fullName": "EFForg/privacybadger",
       "url": "https://github.com/EFForg/privacybadger",
-      "stars": 3920,
+      "stars": 3922,
       "language": "JavaScript",
-      "score": 54,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（54 分，C 级）"
-    },
-    {
-      "fullName": "madong-code/madong-admin-saas",
-      "url": "https://github.com/madong-code/madong-admin-saas",
-      "stars": 1270,
-      "language": "PHP",
       "score": 54,
       "grade": "C",
       "reason": "low-score",
@@ -2201,7 +2284,7 @@
     {
       "fullName": "botswin/BotBrowser",
       "url": "https://github.com/botswin/BotBrowser",
-      "stars": 2694,
+      "stars": 2695,
       "language": "TypeScript",
       "score": 54,
       "grade": "C",
@@ -2212,7 +2295,7 @@
     {
       "fullName": "plabayo/rama",
       "url": "https://github.com/plabayo/rama",
-      "stars": 1320,
+      "stars": 1323,
       "language": "Rust",
       "score": 54,
       "grade": "C",
@@ -2223,7 +2306,7 @@
     {
       "fullName": "TheAlgorithms/Python",
       "url": "https://github.com/TheAlgorithms/Python",
-      "stars": 226951,
+      "stars": 226975,
       "language": "Python",
       "score": 53,
       "grade": "C",
@@ -2234,8 +2317,19 @@
     {
       "fullName": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": 64380,
+      "stars": 64660,
       "language": "TypeScript",
+      "score": 53,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（53 分，C 级）"
+    },
+    {
+      "fullName": "zach22-1999/amazon-skills",
+      "url": "https://github.com/zach22-1999/amazon-skills",
+      "stars": 287,
+      "language": "Python",
       "score": 53,
       "grade": "C",
       "reason": "low-score",
@@ -2256,7 +2350,7 @@
     {
       "fullName": "fastlane/fastlane",
       "url": "https://github.com/fastlane/fastlane",
-      "stars": 42697,
+      "stars": 42701,
       "language": "Ruby",
       "score": 53,
       "grade": "C",
@@ -2267,19 +2361,8 @@
     {
       "fullName": "honestbleeps/Reddit-Enhancement-Suite",
       "url": "https://github.com/honestbleeps/Reddit-Enhancement-Suite",
-      "stars": 4570,
+      "stars": 4571,
       "language": "JavaScript",
-      "score": 53,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（53 分，C 级）"
-    },
-    {
-      "fullName": "runzhliu/welink",
-      "url": "https://github.com/runzhliu/welink",
-      "stars": 348,
-      "language": "TypeScript",
       "score": 53,
       "grade": "C",
       "reason": "low-score",
@@ -2300,7 +2383,7 @@
     {
       "fullName": "soxoj/maigret",
       "url": "https://github.com/soxoj/maigret",
-      "stars": 42192,
+      "stars": 42219,
       "language": "Python",
       "score": 53,
       "grade": "C",
@@ -2311,7 +2394,7 @@
     {
       "fullName": "spider-rs/spider",
       "url": "https://github.com/spider-rs/spider",
-      "stars": 2903,
+      "stars": 2905,
       "language": "Rust",
       "score": 53,
       "grade": "C",
@@ -2333,19 +2416,8 @@
     {
       "fullName": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 343021,
+      "stars": 343438,
       "language": "Shell",
-      "score": 52,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（52 分，C 级）"
-    },
-    {
-      "fullName": "anomalyco/opencode",
-      "url": "https://github.com/anomalyco/opencode",
-      "stars": 235763,
-      "language": "Rust",
       "score": 52,
       "grade": "C",
       "reason": "low-score",
@@ -2355,7 +2427,7 @@
     {
       "fullName": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181724,
+      "stars": 181771,
       "language": "Dart",
       "score": 52,
       "grade": "C",
@@ -2366,7 +2438,7 @@
     {
       "fullName": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
-      "stars": 170184,
+      "stars": 170261,
       "language": "Python",
       "score": 52,
       "grade": "C",
@@ -2377,7 +2449,7 @@
     {
       "fullName": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
-      "stars": 156728,
+      "stars": 156858,
       "language": "Python",
       "score": 52,
       "grade": "C",
@@ -2388,7 +2460,7 @@
     {
       "fullName": "langchain-ai/langchain",
       "url": "https://github.com/langchain-ai/langchain",
-      "stars": 151135,
+      "stars": 151172,
       "language": "Python",
       "score": 52,
       "grade": "C",
@@ -2399,7 +2471,7 @@
     {
       "fullName": "infiniflow/ragflow",
       "url": "https://github.com/infiniflow/ragflow",
-      "stars": 95843,
+      "stars": 95875,
       "language": "Go",
       "score": 52,
       "grade": "C",
@@ -2410,7 +2482,7 @@
     {
       "fullName": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
-      "stars": 86749,
+      "stars": 86773,
       "language": "Python",
       "score": 52,
       "grade": "C",
@@ -2421,7 +2493,7 @@
     {
       "fullName": "HKUDS/nanobot",
       "url": "https://github.com/HKUDS/nanobot",
-      "stars": 50963,
+      "stars": 50991,
       "language": "Python",
       "score": 52,
       "grade": "C",
@@ -2432,7 +2504,7 @@
     {
       "fullName": "langchain-ai/langgraph",
       "url": "https://github.com/langchain-ai/langgraph",
-      "stars": 46723,
+      "stars": 46774,
       "language": "Python",
       "score": 52,
       "grade": "C",
@@ -2443,7 +2515,7 @@
     {
       "fullName": "Kong/kong",
       "url": "https://github.com/Kong/kong",
-      "stars": 44539,
+      "stars": 44547,
       "language": "Lua",
       "score": 52,
       "grade": "C",
@@ -2454,7 +2526,7 @@
     {
       "fullName": "Ryze-AI-Adgent/marketing-engineering-skills",
       "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
-      "stars": 10162,
+      "stars": 10194,
       "language": "JavaScript",
       "score": 52,
       "grade": "C",
@@ -2476,7 +2548,7 @@
     {
       "fullName": "jarun/nnn",
       "url": "https://github.com/jarun/nnn",
-      "stars": 22210,
+      "stars": 22214,
       "language": "C",
       "score": 52,
       "grade": "C",
@@ -2487,7 +2559,7 @@
     {
       "fullName": "gz-yami/mall4j",
       "url": "https://github.com/gz-yami/mall4j",
-      "stars": 5370,
+      "stars": 5372,
       "language": "JavaScript",
       "score": 52,
       "grade": "C",
@@ -2500,6 +2572,17 @@
       "url": "https://github.com/cypress-io/cypress",
       "stars": 51107,
       "language": "TypeScript",
+      "score": 52,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（52 分，C 级）"
+    },
+    {
+      "fullName": "chromedp/chromedp",
+      "url": "https://github.com/chromedp/chromedp",
+      "stars": 13425,
+      "language": "Go",
       "score": 52,
       "grade": "C",
       "reason": "low-score",
@@ -2531,7 +2614,7 @@
     {
       "fullName": "memexgarden/memex-legacy",
       "url": "https://github.com/memexgarden/memex-legacy",
-      "stars": 4727,
+      "stars": 4726,
       "language": "TypeScript",
       "score": 52,
       "grade": "C",
@@ -2551,31 +2634,9 @@
       "summary": "分数不够（52 分，C 级）"
     },
     {
-      "fullName": "isaac-btw/AmericasLauncher",
-      "url": "https://github.com/isaac-btw/AmericasLauncher",
-      "stars": 3726,
-      "language": "C#",
-      "score": 51,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（51 分，C 级）"
-    },
-    {
-      "fullName": "browser-use/browser-use",
-      "url": "https://github.com/browser-use/browser-use",
-      "stars": 124235,
-      "language": "Python",
-      "score": 51,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（51 分，C 级）"
-    },
-    {
       "fullName": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars": 75525,
+      "stars": 75753,
       "language": "HTML",
       "score": 51,
       "grade": "C",
@@ -2586,7 +2647,7 @@
     {
       "fullName": "code-yeongyu/oh-my-openagent",
       "url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "stars": 71636,
+      "stars": 71634,
       "language": "TypeScript",
       "score": 51,
       "grade": "C",
@@ -2597,7 +2658,7 @@
     {
       "fullName": "ActivityWatch/activitywatch",
       "url": "https://github.com/ActivityWatch/activitywatch",
-      "stars": 20185,
+      "stars": 20194,
       "language": "Python",
       "score": 51,
       "grade": "C",
@@ -2608,7 +2669,7 @@
     {
       "fullName": "NervJS/taro",
       "url": "https://github.com/NervJS/taro",
-      "stars": 37780,
+      "stars": 37778,
       "language": "TypeScript",
       "score": 51,
       "grade": "C",
@@ -2619,7 +2680,7 @@
     {
       "fullName": "kriasoft/react-starter-kit",
       "url": "https://github.com/kriasoft/react-starter-kit",
-      "stars": 23751,
+      "stars": 23750,
       "language": "TypeScript",
       "score": 51,
       "grade": "C",
@@ -2652,30 +2713,8 @@
     {
       "fullName": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "stars": 37044,
+      "stars": 37792,
       "language": "Rust",
-      "score": 50,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（50 分，C 级）"
-    },
-    {
-      "fullName": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "stars": 3998,
-      "language": "TypeScript",
-      "score": 50,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（50 分，C 级）"
-    },
-    {
-      "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "stars": 3570,
-      "language": "C++",
       "score": 50,
       "grade": "C",
       "reason": "low-score",
@@ -2685,7 +2724,7 @@
     {
       "fullName": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "stars": 101369,
+      "stars": 101665,
       "language": "JavaScript",
       "score": 50,
       "grade": "C",
@@ -2696,7 +2735,7 @@
     {
       "fullName": "ai-job-search-dev/ai-job-search",
       "url": "https://github.com/ai-job-search-dev/ai-job-search",
-      "stars": 76987,
+      "stars": 77065,
       "language": "Python",
       "score": 50,
       "grade": "C",
@@ -2707,7 +2746,7 @@
     {
       "fullName": "upstash/context7",
       "url": "https://github.com/upstash/context7",
-      "stars": 66890,
+      "stars": 66928,
       "language": "TypeScript",
       "score": 50,
       "grade": "C",
@@ -2718,7 +2757,7 @@
     {
       "fullName": "tombcato/clash-ip-checker",
       "url": "https://github.com/tombcato/clash-ip-checker",
-      "stars": 1112,
+      "stars": 1111,
       "language": "Python",
       "score": 50,
       "grade": "C",
@@ -2729,7 +2768,7 @@
     {
       "fullName": "InstaPy/InstaPy",
       "url": "https://github.com/InstaPy/InstaPy",
-      "stars": 18526,
+      "stars": 18530,
       "language": "Python",
       "score": 50,
       "grade": "C",
@@ -2740,7 +2779,7 @@
     {
       "fullName": "mengxi-ream/read-frog",
       "url": "https://github.com/mengxi-ream/read-frog",
-      "stars": 10777,
+      "stars": 10782,
       "language": "TypeScript",
       "score": 50,
       "grade": "C",
@@ -2751,7 +2790,7 @@
     {
       "fullName": "openstyles/stylus",
       "url": "https://github.com/openstyles/stylus",
-      "stars": 7089,
+      "stars": 7090,
       "language": "JavaScript",
       "score": 50,
       "grade": "C",
@@ -2771,10 +2810,10 @@
       "summary": "分数不够（50 分，C 级）"
     },
     {
-      "fullName": "datawhores/OF-Scraper",
-      "url": "https://github.com/datawhores/OF-Scraper",
-      "stars": 1274,
-      "language": "Python",
+      "fullName": "DoliCloud/SellYourSaas",
+      "url": "https://github.com/DoliCloud/SellYourSaas",
+      "stars": 300,
+      "language": "PHP",
       "score": 50,
       "grade": "C",
       "reason": "low-score",
@@ -2795,7 +2834,7 @@
     {
       "fullName": "iplocate/free-proxy-list",
       "url": "https://github.com/iplocate/free-proxy-list",
-      "stars": 448,
+      "stars": 449,
       "language": "无",
       "score": 50,
       "grade": "C",
@@ -2804,9 +2843,20 @@
       "summary": "分数不够（50 分，C 级）"
     },
     {
+      "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "stars": 3729,
+      "language": "C++",
+      "score": 49,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（49 分，C 级）"
+    },
+    {
       "fullName": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 299507,
+      "stars": 300008,
       "language": "TypeScript",
       "score": 49,
       "grade": "C",
@@ -2817,7 +2867,7 @@
     {
       "fullName": "Bash-it/bash-it",
       "url": "https://github.com/Bash-it/bash-it",
-      "stars": 15323,
+      "stars": 15325,
       "language": "Shell",
       "score": 49,
       "grade": "C",
@@ -2828,7 +2878,7 @@
     {
       "fullName": "wu529778790/panhub.shenzjd.com",
       "url": "https://github.com/wu529778790/panhub.shenzjd.com",
-      "stars": 1975,
+      "stars": 1977,
       "language": "Vue",
       "score": 49,
       "grade": "C",
@@ -2859,6 +2909,17 @@
       "summary": "分数不够（49 分，C 级）"
     },
     {
+      "fullName": "runzhliu/welink",
+      "url": "https://github.com/runzhliu/welink",
+      "stars": 348,
+      "language": "TypeScript",
+      "score": 49,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（49 分，C 级）"
+    },
+    {
       "fullName": "dodopayments/billingsdk",
       "url": "https://github.com/dodopayments/billingsdk",
       "stars": 516,
@@ -2872,8 +2933,19 @@
     {
       "fullName": "janestreet/agent_skills",
       "url": "https://github.com/janestreet/agent_skills",
-      "stars": 21525,
+      "stars": 21636,
       "language": "无",
+      "score": 48,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（48 分，C 级）"
+    },
+    {
+      "fullName": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "stars": 236117,
+      "language": "Rust",
       "score": 48,
       "grade": "C",
       "reason": "low-score",
@@ -2883,7 +2955,7 @@
     {
       "fullName": "anthropics/claude-code",
       "url": "https://github.com/anthropics/claude-code",
-      "stars": 160274,
+      "stars": 160379,
       "language": "TypeScript",
       "score": 48,
       "grade": "C",
@@ -2894,7 +2966,7 @@
     {
       "fullName": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": 123994,
+      "stars": 124077,
       "language": "TypeScript",
       "score": 48,
       "grade": "C",
@@ -2905,7 +2977,7 @@
     {
       "fullName": "aaif-goose/goose",
       "url": "https://github.com/aaif-goose/goose",
-      "stars": 58153,
+      "stars": 58206,
       "language": "Rust",
       "score": 48,
       "grade": "C",
@@ -2916,7 +2988,7 @@
     {
       "fullName": "DeusData/codebase-memory-mcp",
       "url": "https://github.com/DeusData/codebase-memory-mcp",
-      "stars": 50328,
+      "stars": 50365,
       "language": "C",
       "score": 48,
       "grade": "C",
@@ -2938,7 +3010,7 @@
     {
       "fullName": "streetwriters/notesnook",
       "url": "https://github.com/streetwriters/notesnook",
-      "stars": 15112,
+      "stars": 15115,
       "language": "TypeScript",
       "score": 48,
       "grade": "C",
@@ -2949,8 +3021,19 @@
     {
       "fullName": "Zettlr/Zettlr",
       "url": "https://github.com/Zettlr/Zettlr",
-      "stars": 14058,
+      "stars": 14063,
       "language": "TypeScript",
+      "score": 48,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（48 分，C 级）"
+    },
+    {
+      "fullName": "unhappychoice/gitlogue",
+      "url": "https://github.com/unhappychoice/gitlogue",
+      "stars": 5318,
+      "language": "Rust",
       "score": 48,
       "grade": "C",
       "reason": "low-score",
@@ -2960,7 +3043,7 @@
     {
       "fullName": "palxiao/poster-design",
       "url": "https://github.com/palxiao/poster-design",
-      "stars": 5083,
+      "stars": 5087,
       "language": "Vue",
       "score": 48,
       "grade": "C",
@@ -2971,7 +3054,7 @@
     {
       "fullName": "JustArchiNET/ArchiSteamFarm",
       "url": "https://github.com/JustArchiNET/ArchiSteamFarm",
-      "stars": 13944,
+      "stars": 13949,
       "language": "C#",
       "score": 48,
       "grade": "C",
@@ -2982,7 +3065,7 @@
     {
       "fullName": "yomidevs/yomitan",
       "url": "https://github.com/yomidevs/yomitan",
-      "stars": 3010,
+      "stars": 3012,
       "language": "JavaScript",
       "score": 48,
       "grade": "C",
@@ -2993,7 +3076,7 @@
     {
       "fullName": "fushengqian/fuintCatering",
       "url": "https://github.com/fushengqian/fuintCatering",
-      "stars": 467,
+      "stars": 468,
       "language": "Java",
       "score": 48,
       "grade": "C",
@@ -3004,7 +3087,7 @@
     {
       "fullName": "scrapy/scrapy",
       "url": "https://github.com/scrapy/scrapy",
-      "stars": 66001,
+      "stars": 66018,
       "language": "Python",
       "score": 48,
       "grade": "C",
@@ -3015,7 +3098,7 @@
     {
       "fullName": "iiab/iiab",
       "url": "https://github.com/iiab/iiab",
-      "stars": 2081,
+      "stars": 2082,
       "language": "Jinja",
       "score": 48,
       "grade": "C",
@@ -3026,7 +3109,7 @@
     {
       "fullName": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 211416,
+      "stars": 212043,
       "language": "Python",
       "score": 47,
       "grade": "C",
@@ -3037,7 +3120,7 @@
     {
       "fullName": "elie222/inbox-zero",
       "url": "https://github.com/elie222/inbox-zero",
-      "stars": 13442,
+      "stars": 13446,
       "language": "TypeScript",
       "score": 47,
       "grade": "C",
@@ -3081,7 +3164,7 @@
     {
       "fullName": "AzenYes/leaderai-design-toolkit",
       "url": "https://github.com/AzenYes/leaderai-design-toolkit",
-      "stars": 122,
+      "stars": 127,
       "language": "无",
       "score": 47,
       "grade": "C",
@@ -3092,19 +3175,8 @@
     {
       "fullName": "daeuniverse/gg",
       "url": "https://github.com/daeuniverse/gg",
-      "stars": 1934,
+      "stars": 1935,
       "language": "Go",
-      "score": 47,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（47 分，C 级）"
-    },
-    {
-      "fullName": "Yeachan-Heo/oh-my-claudecode",
-      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
-      "stars": 41416,
-      "language": "TypeScript",
       "score": 47,
       "grade": "C",
       "reason": "low-score",
@@ -3114,7 +3186,7 @@
     {
       "fullName": "ImranR98/Obtainium",
       "url": "https://github.com/ImranR98/Obtainium",
-      "stars": 23014,
+      "stars": 23045,
       "language": "Dart",
       "score": 47,
       "grade": "C",
@@ -3125,7 +3197,7 @@
     {
       "fullName": "getmaxun/maxun",
       "url": "https://github.com/getmaxun/maxun",
-      "stars": 18674,
+      "stars": 18682,
       "language": "TypeScript",
       "score": 47,
       "grade": "C",
@@ -3136,7 +3208,7 @@
     {
       "fullName": "DIYgod/RSSHub-Radar",
       "url": "https://github.com/DIYgod/RSSHub-Radar",
-      "stars": 7456,
+      "stars": 7457,
       "language": "TypeScript",
       "score": 47,
       "grade": "C",
@@ -3147,7 +3219,7 @@
     {
       "fullName": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
-      "stars": 51040,
+      "stars": 51899,
       "language": "Go",
       "score": 46,
       "grade": "C",
@@ -3158,7 +3230,7 @@
     {
       "fullName": "openai/math",
       "url": "https://github.com/openai/math",
-      "stars": 22012,
+      "stars": 22040,
       "language": "Lean",
       "score": 46,
       "grade": "C",
@@ -3169,19 +3241,8 @@
     {
       "fullName": "freeCodeCamp/freeCodeCamp",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 460515,
+      "stars": 460548,
       "language": "TypeScript",
-      "score": 46,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（46 分，C 级）"
-    },
-    {
-      "fullName": "farion1231/cc-switch",
-      "url": "https://github.com/farion1231/cc-switch",
-      "stars": 163636,
-      "language": "Rust",
       "score": 46,
       "grade": "C",
       "reason": "low-score",
@@ -3191,7 +3252,7 @@
     {
       "fullName": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
-      "stars": 113049,
+      "stars": 113537,
       "language": "TypeScript",
       "score": 46,
       "grade": "C",
@@ -3202,7 +3263,7 @@
     {
       "fullName": "Mintplex-Labs/anything-llm",
       "url": "https://github.com/Mintplex-Labs/anything-llm",
-      "stars": 69562,
+      "stars": 69591,
       "language": "JavaScript",
       "score": 46,
       "grade": "C",
@@ -3213,7 +3274,7 @@
     {
       "fullName": "ruvnet/RuView",
       "url": "https://github.com/ruvnet/RuView",
-      "stars": 110220,
+      "stars": 110404,
       "language": "Rust",
       "score": 46,
       "grade": "C",
@@ -3224,7 +3285,7 @@
     {
       "fullName": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 43228,
+      "stars": 43555,
       "language": "Python",
       "score": 46,
       "grade": "C",
@@ -3257,7 +3318,7 @@
     {
       "fullName": "files-community/Files",
       "url": "https://github.com/files-community/Files",
-      "stars": 47504,
+      "stars": 47527,
       "language": "C#",
       "score": 46,
       "grade": "C",
@@ -3279,7 +3340,7 @@
     {
       "fullName": "puppeteer/puppeteer",
       "url": "https://github.com/puppeteer/puppeteer",
-      "stars": 95989,
+      "stars": 95995,
       "language": "TypeScript",
       "score": 46,
       "grade": "C",
@@ -3290,7 +3351,7 @@
     {
       "fullName": "googleworkspace/cli",
       "url": "https://github.com/googleworkspace/cli",
-      "stars": 32902,
+      "stars": 32930,
       "language": "Rust",
       "score": 46,
       "grade": "C",
@@ -3301,7 +3362,7 @@
     {
       "fullName": "apify/crawlee",
       "url": "https://github.com/apify/crawlee",
-      "stars": 26832,
+      "stars": 26836,
       "language": "TypeScript",
       "score": 46,
       "grade": "C",
@@ -3312,8 +3373,19 @@
     {
       "fullName": "OpnForm/OpnForm",
       "url": "https://github.com/OpnForm/OpnForm",
-      "stars": 4083,
+      "stars": 4084,
       "language": "PHP",
+      "score": 46,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（46 分，C 级）"
+    },
+    {
+      "fullName": "datawhores/OF-Scraper",
+      "url": "https://github.com/datawhores/OF-Scraper",
+      "stars": 1275,
+      "language": "Python",
       "score": 46,
       "grade": "C",
       "reason": "low-score",
@@ -3323,7 +3395,7 @@
     {
       "fullName": "Minireel/HGhub",
       "url": "https://github.com/Minireel/HGhub",
-      "stars": 15293,
+      "stars": 15333,
       "language": "Rust",
       "score": 45,
       "grade": "C",
@@ -3334,7 +3406,7 @@
     {
       "fullName": "ohmyzsh/ohmyzsh",
       "url": "https://github.com/ohmyzsh/ohmyzsh",
-      "stars": 191536,
+      "stars": 191595,
       "language": "Shell",
       "score": 45,
       "grade": "C",
@@ -3345,7 +3417,7 @@
     {
       "fullName": "bizspring-mall/BizSpring-Cross-Border-Mall",
       "url": "https://github.com/bizspring-mall/BizSpring-Cross-Border-Mall",
-      "stars": 510,
+      "stars": 511,
       "language": "Vue",
       "score": 45,
       "grade": "C",
@@ -3356,7 +3428,7 @@
     {
       "fullName": "Cp0204/quark-auto-save",
       "url": "https://github.com/Cp0204/quark-auto-save",
-      "stars": 3160,
+      "stars": 3162,
       "language": "Python",
       "score": 45,
       "grade": "C",
@@ -3367,7 +3439,7 @@
     {
       "fullName": "ansible/awx",
       "url": "https://github.com/ansible/awx",
-      "stars": 15695,
+      "stars": 15697,
       "language": "Python",
       "score": 45,
       "grade": "C",
@@ -3389,7 +3461,7 @@
     {
       "fullName": "oxylabs/how-to-scrape-google-trends",
       "url": "https://github.com/oxylabs/how-to-scrape-google-trends",
-      "stars": 2908,
+      "stars": 2907,
       "language": "Python",
       "score": 45,
       "grade": "C",
@@ -3400,7 +3472,7 @@
     {
       "fullName": "Gathin23/cleanyourtv",
       "url": "https://github.com/Gathin23/cleanyourtv",
-      "stars": 66364,
+      "stars": 66525,
       "language": "Python",
       "score": 44,
       "grade": "C",
@@ -3411,7 +3483,7 @@
     {
       "fullName": "ultraworkers/claw-code",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194134,
+      "stars": 194102,
       "language": "Rust",
       "score": 44,
       "grade": "C",
@@ -3422,7 +3494,7 @@
     {
       "fullName": "atlas-engineer/nyxt",
       "url": "https://github.com/atlas-engineer/nyxt",
-      "stars": 11111,
+      "stars": 11115,
       "language": "Common Lisp",
       "score": 44,
       "grade": "C",
@@ -3433,7 +3505,7 @@
     {
       "fullName": "tasks/tasks",
       "url": "https://github.com/tasks/tasks",
-      "stars": 5902,
+      "stars": 5905,
       "language": "Kotlin",
       "score": 44,
       "grade": "C",
@@ -3455,7 +3527,7 @@
     {
       "fullName": "frappe/press",
       "url": "https://github.com/frappe/press",
-      "stars": 606,
+      "stars": 607,
       "language": "Python",
       "score": 44,
       "grade": "C",
@@ -3464,20 +3536,9 @@
       "summary": "分数不够（44 分，C 级）"
     },
     {
-      "fullName": "lemomo-ai/lemo-opuscar",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "stars": 32680,
-      "language": "JavaScript",
-      "score": 43,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（43 分，C 级）"
-    },
-    {
       "fullName": "anefzaoui/misterdownloadmanager",
       "url": "https://github.com/anefzaoui/misterdownloadmanager",
-      "stars": 26855,
+      "stars": 27062,
       "language": "Rust",
       "score": 43,
       "grade": "C",
@@ -3488,7 +3549,7 @@
     {
       "fullName": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 275826,
+      "stars": 276058,
       "language": "Python",
       "score": 43,
       "grade": "C",
@@ -3499,7 +3560,7 @@
     {
       "fullName": "mg-chao/snow-shot",
       "url": "https://github.com/mg-chao/snow-shot",
-      "stars": 9246,
+      "stars": 9297,
       "language": "C++",
       "score": 43,
       "grade": "C",
@@ -3510,7 +3571,7 @@
     {
       "fullName": "xwmx/nb",
       "url": "https://github.com/xwmx/nb",
-      "stars": 8511,
+      "stars": 8512,
       "language": "Shell",
       "score": 43,
       "grade": "C",
@@ -3521,7 +3582,7 @@
     {
       "fullName": "Horace-Maxwell/horosa-skill",
       "url": "https://github.com/Horace-Maxwell/horosa-skill",
-      "stars": 732,
+      "stars": 737,
       "language": "Python",
       "score": 43,
       "grade": "C",
@@ -3543,7 +3604,7 @@
     {
       "fullName": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "stars": 23683,
+      "stars": 24341,
       "language": "无",
       "score": 42,
       "grade": "C",
@@ -3554,8 +3615,30 @@
     {
       "fullName": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "stars": 5751,
+      "stars": 5779,
       "language": "Swift",
+      "score": 42,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（42 分，C 级）"
+    },
+    {
+      "fullName": "isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "stars": 3776,
+      "language": "C#",
+      "score": 42,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（42 分，C 级）"
+    },
+    {
+      "fullName": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "stars": 33118,
+      "language": "JavaScript",
       "score": 42,
       "grade": "C",
       "reason": "low-score",
@@ -3565,7 +3648,7 @@
     {
       "fullName": "tensorflow/tensorflow",
       "url": "https://github.com/tensorflow/tensorflow",
-      "stars": 200220,
+      "stars": 200270,
       "language": "C++",
       "score": 42,
       "grade": "C",
@@ -3576,8 +3659,19 @@
     {
       "fullName": "twbs/bootstrap",
       "url": "https://github.com/twbs/bootstrap",
-      "stars": 175662,
+      "stars": 175663,
       "language": "JavaScript",
+      "score": 42,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（42 分，C 级）"
+    },
+    {
+      "fullName": "alainm23/planify",
+      "url": "https://github.com/alainm23/planify",
+      "stars": 5869,
+      "language": "Vala",
       "score": 42,
       "grade": "C",
       "reason": "low-score",
@@ -3587,7 +3681,7 @@
     {
       "fullName": "xisohi/CHINA-IPTV",
       "url": "https://github.com/xisohi/CHINA-IPTV",
-      "stars": 2304,
+      "stars": 2308,
       "language": "HTML",
       "score": 42,
       "grade": "C",
@@ -3598,7 +3692,7 @@
     {
       "fullName": "microsoft/playwright",
       "url": "https://github.com/microsoft/playwright",
-      "stars": 103304,
+      "stars": 103378,
       "language": "TypeScript",
       "score": 42,
       "grade": "C",
@@ -3609,7 +3703,7 @@
     {
       "fullName": "appium/appium",
       "url": "https://github.com/appium/appium",
-      "stars": 22380,
+      "stars": 22382,
       "language": "TypeScript",
       "score": 42,
       "grade": "C",
@@ -3620,7 +3714,7 @@
     {
       "fullName": "horizon-rust/horizon",
       "url": "https://github.com/horizon-rust/horizon",
-      "stars": 15984,
+      "stars": 16052,
       "language": "Rust",
       "score": 41,
       "grade": "C",
@@ -3631,7 +3725,7 @@
     {
       "fullName": "immersive-translate/immersive-translate",
       "url": "https://github.com/immersive-translate/immersive-translate",
-      "stars": 20135,
+      "stars": 20162,
       "language": "无",
       "score": 41,
       "grade": "C",
@@ -3642,7 +3736,7 @@
     {
       "fullName": "daijro/camoucat",
       "url": "https://github.com/daijro/camoucat",
-      "stars": 15074,
+      "stars": 15119,
       "language": "C",
       "score": 41,
       "grade": "C",
@@ -3653,19 +3747,8 @@
     {
       "fullName": "Zagitta/gpu-unlock",
       "url": "https://github.com/Zagitta/gpu-unlock",
-      "stars": 24696,
+      "stars": 24755,
       "language": "C",
-      "score": 40,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（40 分，C 级）"
-    },
-    {
-      "fullName": "EbookFoundation/free-programming-books",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "stars": 404266,
-      "language": "Python",
       "score": 40,
       "grade": "C",
       "reason": "low-score",
@@ -3675,7 +3758,18 @@
     {
       "fullName": "Comfy-Org/ComfyUI",
       "url": "https://github.com/Comfy-Org/ComfyUI",
-      "stars": 152760,
+      "stars": 152928,
+      "language": "Python",
+      "score": 40,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（40 分，C 级）"
+    },
+    {
+      "fullName": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "stars": 404315,
       "language": "Python",
       "score": 40,
       "grade": "C",
@@ -3686,7 +3780,7 @@
     {
       "fullName": "espanso/espanso",
       "url": "https://github.com/espanso/espanso",
-      "stars": 15005,
+      "stars": 15012,
       "language": "Rust",
       "score": 40,
       "grade": "C",
@@ -3697,7 +3791,7 @@
     {
       "fullName": "vercel-labs/agent-desktop",
       "url": "https://github.com/vercel-labs/agent-desktop",
-      "stars": 29506,
+      "stars": 29555,
       "language": "Rust",
       "score": 40,
       "grade": "C",
@@ -3708,7 +3802,7 @@
     {
       "fullName": "libredirect/browser_extension",
       "url": "https://github.com/libredirect/browser_extension",
-      "stars": 4130,
+      "stars": 4131,
       "language": "JSON",
       "score": 40,
       "grade": "C",
@@ -3719,7 +3813,7 @@
     {
       "fullName": "sfumato-ai/tela",
       "url": "https://github.com/sfumato-ai/tela",
-      "stars": 2893,
+      "stars": 3003,
       "language": "C++",
       "score": 39,
       "grade": "C",
@@ -3730,7 +3824,7 @@
     {
       "fullName": "lobehub/lobehub",
       "url": "https://github.com/lobehub/lobehub",
-      "stars": 86883,
+      "stars": 86911,
       "language": "TypeScript",
       "score": 39,
       "grade": "C",
@@ -3741,19 +3835,8 @@
     {
       "fullName": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
-      "stars": 44203,
+      "stars": 44382,
       "language": "JavaScript",
-      "score": 39,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（39 分，C 级）"
-    },
-    {
-      "fullName": "joshbuchea/HEAD",
-      "url": "https://github.com/joshbuchea/HEAD",
-      "stars": 30266,
-      "language": "无",
       "score": 39,
       "grade": "C",
       "reason": "low-score",
@@ -3785,7 +3868,7 @@
     {
       "fullName": "snooppr/snoop",
       "url": "https://github.com/snooppr/snoop",
-      "stars": 4093,
+      "stars": 4094,
       "language": "Python",
       "score": 39,
       "grade": "C",
@@ -3796,7 +3879,7 @@
     {
       "fullName": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "stars": 9453,
+      "stars": 9502,
       "language": "Assembly",
       "score": 38,
       "grade": "C",
@@ -3807,7 +3890,7 @@
     {
       "fullName": "mrnote-ai/MRNote",
       "url": "https://github.com/mrnote-ai/MRNote",
-      "stars": 4215,
+      "stars": 4306,
       "language": "TypeScript",
       "score": 38,
       "grade": "C",
@@ -3818,7 +3901,7 @@
     {
       "fullName": "mudler/LocalAI",
       "url": "https://github.com/mudler/LocalAI",
-      "stars": 51113,
+      "stars": 51134,
       "language": "Go",
       "score": 38,
       "grade": "C",
@@ -3829,7 +3912,7 @@
     {
       "fullName": "yaojingang/GEOFlow",
       "url": "https://github.com/yaojingang/GEOFlow",
-      "stars": 4362,
+      "stars": 4370,
       "language": "PHP",
       "score": 38,
       "grade": "C",
@@ -3840,7 +3923,7 @@
     {
       "fullName": "vicinaehq/vicinae",
       "url": "https://github.com/vicinaehq/vicinae",
-      "stars": 11001,
+      "stars": 11012,
       "language": "C++",
       "score": 38,
       "grade": "C",
@@ -3851,7 +3934,18 @@
     {
       "fullName": "beautifulrem/tdl-next",
       "url": "https://github.com/beautifulrem/tdl-next",
-      "stars": 3080,
+      "stars": 3091,
+      "language": "Rust",
+      "score": 37,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（37 分，C 级）"
+    },
+    {
+      "fullName": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "stars": 26514,
       "language": "Rust",
       "score": 37,
       "grade": "C",
@@ -3862,7 +3956,18 @@
     {
       "fullName": "nilbuild/developer-roadmap",
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374476,
+      "stars": 374537,
+      "language": "TypeScript",
+      "score": 37,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（37 分，C 级）"
+    },
+    {
+      "fullName": "Yeachan-Heo/oh-my-claudecode",
+      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+      "stars": 41425,
       "language": "TypeScript",
       "score": 37,
       "grade": "C",
@@ -3873,7 +3978,7 @@
     {
       "fullName": "qusong0627/QuantMind",
       "url": "https://github.com/qusong0627/QuantMind",
-      "stars": 2134,
+      "stars": 2135,
       "language": "Python",
       "score": 37,
       "grade": "C",
@@ -3895,7 +4000,7 @@
     {
       "fullName": "LewisOrton/tailremote",
       "url": "https://github.com/LewisOrton/tailremote",
-      "stars": 15512,
+      "stars": 16439,
       "language": "C",
       "score": 36,
       "grade": "C",
@@ -3906,19 +4011,8 @@
     {
       "fullName": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": 11100,
+      "stars": 11418,
       "language": "C",
-      "score": 36,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（36 分，C 级）"
-    },
-    {
-      "fullName": "Koimsurai/Arke",
-      "url": "https://github.com/Koimsurai/Arke",
-      "stars": 25540,
-      "language": "Rust",
       "score": 36,
       "grade": "C",
       "reason": "low-score",
@@ -3928,8 +4022,19 @@
     {
       "fullName": "microsoft/ai-agents-for-beginners",
       "url": "https://github.com/microsoft/ai-agents-for-beginners",
-      "stars": 84006,
+      "stars": 84062,
       "language": "Jupyter Notebook",
+      "score": 36,
+      "grade": "C",
+      "reason": "low-score",
+      "redlines": [],
+      "summary": "分数不够（36 分，C 级）"
+    },
+    {
+      "fullName": "FujiwaraChoki/MoneyPrinterV2",
+      "url": "https://github.com/FujiwaraChoki/MoneyPrinterV2",
+      "stars": 32776,
+      "language": "Python",
       "score": 36,
       "grade": "C",
       "reason": "low-score",
@@ -3939,7 +4044,7 @@
     {
       "fullName": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 215251,
+      "stars": 215459,
       "language": "TypeScript",
       "score": 35,
       "grade": "C",
@@ -3950,7 +4055,7 @@
     {
       "fullName": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "stars": 163619,
+      "stars": 163694,
       "language": "Python",
       "score": 35,
       "grade": "C",
@@ -3961,7 +4066,7 @@
     {
       "fullName": "CherryHQ/cherry-studio",
       "url": "https://github.com/CherryHQ/cherry-studio",
-      "stars": 54758,
+      "stars": 54801,
       "language": "TypeScript",
       "score": 35,
       "grade": "C",
@@ -3972,7 +4077,7 @@
     {
       "fullName": "plainhub/plain-app",
       "url": "https://github.com/plainhub/plain-app",
-      "stars": 7462,
+      "stars": 7471,
       "language": "Kotlin",
       "score": 35,
       "grade": "C",
@@ -3983,7 +4088,7 @@
     {
       "fullName": "bizspring-open/BizSpring-Cloud-Mall",
       "url": "https://github.com/bizspring-open/BizSpring-Cloud-Mall",
-      "stars": 504,
+      "stars": 505,
       "language": "Java",
       "score": 35,
       "grade": "C",
@@ -3994,7 +4099,7 @@
     {
       "fullName": "relaticle/relaticle",
       "url": "https://github.com/relaticle/relaticle",
-      "stars": 1985,
+      "stars": 1986,
       "language": "PHP",
       "score": 35,
       "grade": "C",
@@ -4016,7 +4121,7 @@
     {
       "fullName": "abue-ammar/tinycast",
       "url": "https://github.com/abue-ammar/tinycast",
-      "stars": 10797,
+      "stars": 10990,
       "language": "Swift",
       "score": 34,
       "grade": "C",
@@ -4027,7 +4132,7 @@
     {
       "fullName": "meteroid-oss/meteroid",
       "url": "https://github.com/meteroid-oss/meteroid",
-      "stars": 1394,
+      "stars": 1398,
       "language": "Rust",
       "score": 34,
       "grade": "C",
@@ -4038,7 +4143,7 @@
     {
       "fullName": "gitroomhq/postiz-app",
       "url": "https://github.com/gitroomhq/postiz-app",
-      "stars": 44423,
+      "stars": 44471,
       "language": "TypeScript",
       "score": 33,
       "grade": "C",
@@ -4049,7 +4154,7 @@
     {
       "fullName": "QwenLM/Qwen-SVG",
       "url": "https://github.com/QwenLM/Qwen-SVG",
-      "stars": 3891,
+      "stars": 3913,
       "language": "无",
       "score": 32,
       "grade": "C",
@@ -4060,7 +4165,7 @@
     {
       "fullName": "netdata/netdata",
       "url": "https://github.com/netdata/netdata",
-      "stars": 82029,
+      "stars": 82030,
       "language": "Go",
       "score": 32,
       "grade": "C",
@@ -4071,7 +4176,7 @@
     {
       "fullName": "AstrBotDevs/AstrBot",
       "url": "https://github.com/AstrBotDevs/AstrBot",
-      "stars": 48760,
+      "stars": 48813,
       "language": "Python",
       "score": 32,
       "grade": "C",
@@ -4082,7 +4187,7 @@
     {
       "fullName": "Tianyu199509/DeskBox",
       "url": "https://github.com/Tianyu199509/DeskBox",
-      "stars": 11858,
+      "stars": 11910,
       "language": "C#",
       "score": 32,
       "grade": "C",
@@ -4115,7 +4220,7 @@
     {
       "fullName": "Skyvern-AI/skyvern",
       "url": "https://github.com/Skyvern-AI/skyvern",
-      "stars": 23746,
+      "stars": 23752,
       "language": "Python",
       "score": 31,
       "grade": "C",
@@ -4126,7 +4231,7 @@
     {
       "fullName": "browseros-ai/BrowserOS",
       "url": "https://github.com/browseros-ai/BrowserOS",
-      "stars": 14796,
+      "stars": 14810,
       "language": "Rust",
       "score": 31,
       "grade": "C",
@@ -4159,7 +4264,7 @@
     {
       "fullName": "ShareX/ShareX",
       "url": "https://github.com/ShareX/ShareX",
-      "stars": 42627,
+      "stars": 42659,
       "language": "C#",
       "score": 30,
       "grade": "C",
@@ -4170,7 +4275,7 @@
     {
       "fullName": "mrkai77/Loop",
       "url": "https://github.com/mrkai77/Loop",
-      "stars": 12154,
+      "stars": 12159,
       "language": "Swift",
       "score": 30,
       "grade": "C",
@@ -4181,7 +4286,7 @@
     {
       "fullName": "AutoHotkey/AutoHotkey",
       "url": "https://github.com/AutoHotkey/AutoHotkey",
-      "stars": 13691,
+      "stars": 13697,
       "language": "C++",
       "score": 30,
       "grade": "C",
@@ -4192,7 +4297,7 @@
     {
       "fullName": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188702,
+      "stars": 188717,
       "language": "Python",
       "score": 29,
       "grade": "C",
@@ -4203,7 +4308,7 @@
     {
       "fullName": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
-      "stars": 96116,
+      "stars": 96162,
       "language": "TypeScript",
       "score": 29,
       "grade": "C",
@@ -4214,7 +4319,7 @@
     {
       "fullName": "siyuan-note/siyuan",
       "url": "https://github.com/siyuan-note/siyuan",
-      "stars": 47817,
+      "stars": 47829,
       "language": "TypeScript",
       "score": 29,
       "grade": "C",
@@ -4225,7 +4330,7 @@
     {
       "fullName": "omnivore-app/omnivore",
       "url": "https://github.com/omnivore-app/omnivore",
-      "stars": 16460,
+      "stars": 16464,
       "language": "TypeScript",
       "score": 29,
       "grade": "C",
@@ -4236,7 +4341,7 @@
     {
       "fullName": "gildas-lormeau/SingleFile",
       "url": "https://github.com/gildas-lormeau/SingleFile",
-      "stars": 23252,
+      "stars": 23263,
       "language": "JavaScript",
       "score": 29,
       "grade": "C",
@@ -4247,7 +4352,7 @@
     {
       "fullName": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
-      "stars": 35128,
+      "stars": 36542,
       "language": "Rust",
       "score": 28,
       "grade": "C",
@@ -4258,7 +4363,7 @@
     {
       "fullName": "tinyhumansai/openhuman",
       "url": "https://github.com/tinyhumansai/openhuman",
-      "stars": 43303,
+      "stars": 43323,
       "language": "Rust",
       "score": 28,
       "grade": "C",
@@ -4269,7 +4374,7 @@
     {
       "fullName": "dailydotdev/daily",
       "url": "https://github.com/dailydotdev/daily",
-      "stars": 20197,
+      "stars": 20201,
       "language": "JavaScript",
       "score": 28,
       "grade": "C",
@@ -4280,7 +4385,7 @@
     {
       "fullName": "voyager-crew/voyager",
       "url": "https://github.com/voyager-crew/voyager",
-      "stars": 21053,
+      "stars": 21071,
       "language": "TypeScript",
       "score": 27,
       "grade": "C",
@@ -4291,19 +4396,8 @@
     {
       "fullName": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "stars": 161899,
+      "stars": 162009,
       "language": "Svelte",
-      "score": 25,
-      "grade": "C",
-      "reason": "low-score",
-      "redlines": [],
-      "summary": "分数不够（25 分，C 级）"
-    },
-    {
-      "fullName": "passbolt/passbolt_api",
-      "url": "https://github.com/passbolt/passbolt_api",
-      "stars": 6288,
-      "language": "PHP",
       "score": 25,
       "grade": "C",
       "reason": "low-score",
@@ -4313,7 +4407,7 @@
     {
       "fullName": "arendst/Tasmota",
       "url": "https://github.com/arendst/Tasmota",
-      "stars": 25111,
+      "stars": 25112,
       "language": "C",
       "score": 24,
       "grade": "C",
@@ -4324,7 +4418,7 @@
     {
       "fullName": "pbek/QOwnNotes",
       "url": "https://github.com/pbek/QOwnNotes",
-      "stars": 6012,
+      "stars": 6016,
       "language": "C++",
       "score": 24,
       "grade": "C",
@@ -4335,7 +4429,7 @@
     {
       "fullName": "paywallpro/paywall-gallery",
       "url": "https://github.com/paywallpro/paywall-gallery",
-      "stars": 984,
+      "stars": 985,
       "language": "无",
       "score": 23,
       "grade": "C",
@@ -4346,7 +4440,7 @@
     {
       "fullName": "Wox-launcher/Wox",
       "url": "https://github.com/Wox-launcher/Wox",
-      "stars": 27860,
+      "stars": 27867,
       "language": "Go",
       "score": 22,
       "grade": "C",
@@ -4357,7 +4451,7 @@
     {
       "fullName": "torvalds/linux",
       "url": "https://github.com/torvalds/linux",
-      "stars": 257677,
+      "stars": 257792,
       "language": "C",
       "score": 21,
       "grade": "C",
@@ -4368,7 +4462,7 @@
     {
       "fullName": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 223542,
+      "stars": 223822,
       "language": "TypeScript",
       "score": 21,
       "grade": "C",
@@ -4379,7 +4473,7 @@
     {
       "fullName": "khoj-ai/khoj",
       "url": "https://github.com/khoj-ai/khoj",
-      "stars": 38527,
+      "stars": 38538,
       "language": "Python",
       "score": 21,
       "grade": "C",
@@ -4390,7 +4484,7 @@
     {
       "fullName": "proxifly/free-proxy-list",
       "url": "https://github.com/proxifly/free-proxy-list",
-      "stars": 7262,
+      "stars": 7265,
       "language": "无",
       "score": 20,
       "grade": "C",
@@ -4401,7 +4495,7 @@
     {
       "fullName": "clash-verge-rev/clash-verge-rev",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "stars": 167135,
+      "stars": 167427,
       "language": "Rust",
       "score": 19,
       "grade": "C",
@@ -4410,26 +4504,9 @@
       "summary": "分数不够（19 分，C 级）"
     },
     {
-      "fullName": "new92/instatools",
-      "url": "https://github.com/new92/instatools",
-      "stars": 349,
-      "language": "Python",
-      "score": null,
-      "grade": null,
-      "reason": "redline",
-      "redlines": [
-        {
-          "code": "list",
-          "label": "纯清单合集",
-          "detail": "名称/简介/标签命中「collection of」，形态是一堆谁都能下的文件"
-        }
-      ],
-      "summary": "纯清单合集"
-    },
-    {
       "fullName": "zarockfat/zgg-find-ecommerce-skills",
       "url": "https://github.com/zarockfat/zgg-find-ecommerce-skills",
-      "stars": 353,
+      "stars": 355,
       "language": "HTML",
       "score": null,
       "grade": null,
@@ -4439,23 +4516,6 @@
           "code": "list",
           "label": "纯清单合集",
           "detail": "名称/简介/标签命中「导航」，形态是一堆谁都能下的文件"
-        }
-      ],
-      "summary": "纯清单合集"
-    },
-    {
-      "fullName": "microlinkhq/top-user-agents",
-      "url": "https://github.com/microlinkhq/top-user-agents",
-      "stars": 387,
-      "language": "JavaScript",
-      "score": null,
-      "grade": null,
-      "reason": "redline",
-      "redlines": [
-        {
-          "code": "list",
-          "label": "纯清单合集",
-          "detail": "名称/简介/标签命中「list of」，形态是一堆谁都能下的文件"
         }
       ],
       "summary": "纯清单合集"
@@ -4480,7 +4540,7 @@
     {
       "fullName": "cbusifabcap/daily_free_vpn",
       "url": "https://github.com/cbusifabcap/daily_free_vpn",
-      "stars": 551,
+      "stars": 554,
       "language": "无",
       "score": null,
       "grade": null,
@@ -4529,9 +4589,26 @@
       "summary": "破解 / 绕过"
     },
     {
+      "fullName": "PennyJoly/linktre-tools",
+      "url": "https://github.com/PennyJoly/linktre-tools",
+      "stars": 626,
+      "language": "无",
+      "score": null,
+      "grade": null,
+      "reason": "redline",
+      "redlines": [
+        {
+          "code": "list",
+          "label": "纯清单合集",
+          "detail": "名称/简介/标签命中「导航」，形态是一堆谁都能下的文件"
+        }
+      ],
+      "summary": "纯清单合集"
+    },
+    {
       "fullName": "zhaoyang51/vpn-tizi-fanqiang",
       "url": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
-      "stars": 597,
+      "stars": 626,
       "language": "无",
       "score": null,
       "grade": null,
@@ -4546,10 +4623,10 @@
       "summary": "破解 / 绕过"
     },
     {
-      "fullName": "PennyJoly/linktre-tools",
-      "url": "https://github.com/PennyJoly/linktre-tools",
-      "stars": 626,
-      "language": "无",
+      "fullName": "codiume/orbit",
+      "url": "https://github.com/codiume/orbit",
+      "stars": 628,
+      "language": "TypeScript",
       "score": null,
       "grade": null,
       "reason": "redline",
@@ -4557,7 +4634,7 @@
         {
           "code": "list",
           "label": "纯清单合集",
-          "detail": "名称/简介/标签命中「导航」，形态是一堆谁都能下的文件"
+          "detail": "名称/简介/标签命中「collection of」，形态是一堆谁都能下的文件"
         }
       ],
       "summary": "纯清单合集"
@@ -4614,23 +4691,6 @@
       "summary": "纯清单合集"
     },
     {
-      "fullName": "wwmz/WMZDropDownMenu",
-      "url": "https://github.com/wwmz/WMZDropDownMenu",
-      "stars": 727,
-      "language": "Objective-C",
-      "score": null,
-      "grade": null,
-      "reason": "redline",
-      "redlines": [
-        {
-          "code": "stale",
-          "label": "一年多没提交",
-          "detail": "最后一次 push 在 1547 天前（2022-09-28T08:59:12Z）"
-        }
-      ],
-      "summary": "一年多没提交"
-    },
-    {
       "fullName": "pythonzm/Ops",
       "url": "https://github.com/pythonzm/Ops",
       "stars": 729,
@@ -4642,7 +4702,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 937 天前（2024-05-31T04:34:05Z）"
+          "detail": "最后一次 push 在 938 天前（2024-05-31T04:34:05Z）"
         },
         {
           "code": "list",
@@ -4681,7 +4741,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 3430 天前（2017-08-02T08:58:37Z）"
+          "detail": "最后一次 push 在 3431 天前（2017-08-02T08:58:37Z）"
         },
         {
           "code": "list",
@@ -4694,7 +4754,7 @@
     {
       "fullName": "wyzxxz/aksk_tool",
       "url": "https://github.com/wyzxxz/aksk_tool",
-      "stars": 787,
+      "stars": 788,
       "language": "无",
       "score": null,
       "grade": null,
@@ -4703,7 +4763,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 678 天前（2025-02-13T09:17:41Z）"
+          "detail": "最后一次 push 在 679 天前（2025-02-13T09:17:41Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -4720,7 +4780,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 374 天前（2025-12-14T13:09:01Z）"
+          "detail": "最后一次 push 在 375 天前（2025-12-14T13:09:01Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -4737,7 +4797,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 3401 天前（2017-08-31T09:08:07Z）"
+          "detail": "最后一次 push 在 3402 天前（2017-08-31T09:08:07Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -4754,7 +4814,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 2376 天前（2020-06-22T05:22:52Z）"
+          "detail": "最后一次 push 在 2377 天前（2020-06-22T05:22:52Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -4762,7 +4822,7 @@
     {
       "fullName": "flaqai/backlink_skills",
       "url": "https://github.com/flaqai/backlink_skills",
-      "stars": 970,
+      "stars": 972,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -4796,7 +4856,7 @@
     {
       "fullName": "scrapfly/scrapfly-scrapers",
       "url": "https://github.com/scrapfly/scrapfly-scrapers",
-      "stars": 1148,
+      "stars": 1150,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -4822,7 +4882,24 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 2172 天前（2021-01-12T03:02:14Z）"
+          "detail": "最后一次 push 在 2173 天前（2021-01-12T03:02:14Z）"
+        }
+      ],
+      "summary": "一年多没提交"
+    },
+    {
+      "fullName": "eastmaple/easytrojan",
+      "url": "https://github.com/eastmaple/easytrojan",
+      "stars": 1217,
+      "language": "Shell",
+      "score": null,
+      "grade": null,
+      "reason": "redline",
+      "redlines": [
+        {
+          "code": "stale",
+          "label": "一年多没提交",
+          "detail": "最后一次 push 在 1225 天前（2023-08-18T02:52:51Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -4830,7 +4907,7 @@
     {
       "fullName": "Solr159/JavBoss",
       "url": "https://github.com/Solr159/JavBoss",
-      "stars": 1214,
+      "stars": 1222,
       "language": "Go",
       "score": null,
       "grade": null,
@@ -4845,23 +4922,6 @@
       "summary": "纯清单合集"
     },
     {
-      "fullName": "eastmaple/easytrojan",
-      "url": "https://github.com/eastmaple/easytrojan",
-      "stars": 1217,
-      "language": "Shell",
-      "score": null,
-      "grade": null,
-      "reason": "redline",
-      "redlines": [
-        {
-          "code": "stale",
-          "label": "一年多没提交",
-          "detail": "最后一次 push 在 1224 天前（2023-08-18T02:52:51Z）"
-        }
-      ],
-      "summary": "一年多没提交"
-    },
-    {
       "fullName": "easychen/openai-api-proxy",
       "url": "https://github.com/easychen/openai-api-proxy",
       "stars": 1600,
@@ -4873,7 +4933,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 1003 天前（2024-03-26T06:00:10Z）"
+          "detail": "最后一次 push 在 1004 天前（2024-03-26T06:00:10Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -4881,7 +4941,7 @@
     {
       "fullName": "jobbole/awesome-css-cn",
       "url": "https://github.com/jobbole/awesome-css-cn",
-      "stars": 1686,
+      "stars": 1685,
       "language": "无",
       "score": null,
       "grade": null,
@@ -4890,7 +4950,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 2369 天前（2020-06-28T07:13:07Z）"
+          "detail": "最后一次 push 在 2371 天前（2020-06-28T07:13:07Z）"
         },
         {
           "code": "list",
@@ -4920,7 +4980,7 @@
     {
       "fullName": "gege-circle/.github",
       "url": "https://github.com/gege-circle/.github",
-      "stars": 2173,
+      "stars": 2176,
       "language": "无",
       "score": null,
       "grade": null,
@@ -4929,7 +4989,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 445 天前（2025-10-04T07:56:18Z）"
+          "detail": "最后一次 push 在 446 天前（2025-10-04T07:56:18Z）"
         },
         {
           "code": "list",
@@ -4956,7 +5016,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 947 天前（2024-05-20T12:12:58Z）"
+          "detail": "最后一次 push 在 948 天前（2024-05-20T12:12:58Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -4964,7 +5024,7 @@
     {
       "fullName": "Jieyab89/OSINT-Cheat-sheet",
       "url": "https://github.com/Jieyab89/OSINT-Cheat-sheet",
-      "stars": 2366,
+      "stars": 2367,
       "language": "HTML",
       "score": null,
       "grade": null,
@@ -4981,7 +5041,7 @@
     {
       "fullName": "GanjinZero/awesome_Chinese_medical_NLP",
       "url": "https://github.com/GanjinZero/awesome_Chinese_medical_NLP",
-      "stars": 2672,
+      "stars": 2673,
       "language": "无",
       "score": null,
       "grade": null,
@@ -4990,7 +5050,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 1072 天前（2024-01-17T06:47:55Z）"
+          "detail": "最后一次 push 在 1073 天前（2024-01-17T06:47:55Z）"
         },
         {
           "code": "list",
@@ -5012,7 +5072,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 1802 天前（2022-01-16T11:34:30Z）"
+          "detail": "最后一次 push 在 1803 天前（2022-01-16T11:34:30Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -5020,7 +5080,7 @@
     {
       "fullName": "oss-invisible/playwright",
       "url": "https://github.com/oss-invisible/playwright",
-      "stars": 2725,
+      "stars": 2729,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5037,7 +5097,7 @@
     {
       "fullName": "i365dev/awesome-seo",
       "url": "https://github.com/i365dev/awesome-seo",
-      "stars": 2913,
+      "stars": 2915,
       "language": "无",
       "score": null,
       "grade": null,
@@ -5054,7 +5114,7 @@
     {
       "fullName": "caj2pdf/caj2pdf",
       "url": "https://github.com/caj2pdf/caj2pdf",
-      "stars": 3251,
+      "stars": 3253,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5063,7 +5123,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 1009 天前（2024-03-20T02:09:01Z）"
+          "detail": "最后一次 push 在 1010 天前（2024-03-20T02:09:01Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -5071,7 +5131,7 @@
     {
       "fullName": "RitOnchain/awesome-free-ai-apis",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "stars": 3371,
+      "stars": 3388,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5088,7 +5148,7 @@
     {
       "fullName": "cirosantilli/china-dictatorship",
       "url": "https://github.com/cirosantilli/china-dictatorship",
-      "stars": 3419,
+      "stars": 3421,
       "language": "HTML",
       "score": null,
       "grade": null,
@@ -5119,7 +5179,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 1692 天前（2022-05-07T01:51:20Z）"
+          "detail": "最后一次 push 在 1693 天前（2022-05-07T01:51:20Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -5136,7 +5196,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 3396 天前（2017-09-06T00:23:05Z）"
+          "detail": "最后一次 push 在 3397 天前（2017-09-06T00:23:05Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -5161,7 +5221,7 @@
     {
       "fullName": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "stars": 3799,
+      "stars": 4354,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5178,7 +5238,7 @@
     {
       "fullName": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "stars": 4802,
+      "stars": 4818,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5204,7 +5264,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 1255 天前（2023-07-17T12:45:42Z）"
+          "detail": "最后一次 push 在 1256 天前（2023-07-17T12:45:42Z）"
         }
       ],
       "summary": "一年多没提交"
@@ -5212,7 +5272,7 @@
     {
       "fullName": "cirosantilli/x86-bare-metal-examples",
       "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
-      "stars": 5497,
+      "stars": 5500,
       "language": "Assembly",
       "score": null,
       "grade": null,
@@ -5221,7 +5281,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 1620 天前（2022-07-18T05:40:51Z）"
+          "detail": "最后一次 push 在 1621 天前（2022-07-18T05:40:51Z）"
         },
         {
           "code": "list",
@@ -5256,7 +5316,7 @@
     {
       "fullName": "free18/v2ray",
       "url": "https://github.com/free18/v2ray",
-      "stars": 6283,
+      "stars": 6297,
       "language": "无",
       "score": null,
       "grade": null,
@@ -5273,7 +5333,7 @@
     {
       "fullName": "heilcheng/awesome-agent-skills",
       "url": "https://github.com/heilcheng/awesome-agent-skills",
-      "stars": 6531,
+      "stars": 6534,
       "language": "TypeScript",
       "score": null,
       "grade": null,
@@ -5290,7 +5350,7 @@
     {
       "fullName": "lorien/awesome-web-scraping",
       "url": "https://github.com/lorien/awesome-web-scraping",
-      "stars": 8297,
+      "stars": 8300,
       "language": "JavaScript",
       "score": null,
       "grade": null,
@@ -5307,7 +5367,7 @@
     {
       "fullName": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": 8557,
+      "stars": 8618,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5324,7 +5384,7 @@
     {
       "fullName": "ever-co/gauzy",
       "url": "https://github.com/ever-co/gauzy",
-      "stars": 8976,
+      "stars": 8981,
       "language": "TypeScript",
       "score": null,
       "grade": null,
@@ -5341,7 +5401,7 @@
     {
       "fullName": "255kb/stack-on-a-budget",
       "url": "https://github.com/255kb/stack-on-a-budget",
-      "stars": 12503,
+      "stars": 12505,
       "language": "无",
       "score": null,
       "grade": null,
@@ -5358,7 +5418,7 @@
     {
       "fullName": "yihui-dev/awesome-opus5-5-videos",
       "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
-      "stars": 18130,
+      "stars": 18153,
       "language": "无",
       "score": null,
       "grade": null,
@@ -5375,7 +5435,7 @@
     {
       "fullName": "kingcharleslzy-ai/dsh-purge",
       "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-      "stars": 21508,
+      "stars": 21776,
       "language": "JavaScript",
       "score": null,
       "grade": null,
@@ -5392,7 +5452,7 @@
     {
       "fullName": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "stars": 24971,
+      "stars": 25187,
       "language": "TypeScript",
       "score": null,
       "grade": null,
@@ -5409,7 +5469,7 @@
     {
       "fullName": "lissy93/dashy",
       "url": "https://github.com/lissy93/dashy",
-      "stars": 27278,
+      "stars": 27286,
       "language": "Vue",
       "score": null,
       "grade": null,
@@ -5426,7 +5486,7 @@
     {
       "fullName": "Dujltqzv/Some-Many-Books",
       "url": "https://github.com/Dujltqzv/Some-Many-Books",
-      "stars": 27782,
+      "stars": 27846,
       "language": "无",
       "score": null,
       "grade": null,
@@ -5448,7 +5508,7 @@
     {
       "fullName": "jaywcjlove/linux-command",
       "url": "https://github.com/jaywcjlove/linux-command",
-      "stars": 37440,
+      "stars": 37441,
       "language": "Markdown",
       "score": null,
       "grade": null,
@@ -5463,9 +5523,26 @@
       "summary": "纯清单合集"
     },
     {
+      "fullName": "ashishpatel26/500-AI-Agents-Projects",
+      "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+      "stars": 41471,
+      "language": "Python",
+      "score": null,
+      "grade": null,
+      "reason": "redline",
+      "redlines": [
+        {
+          "code": "list",
+          "label": "纯清单合集",
+          "detail": "名称/简介/标签命中「collection of」，形态是一堆谁都能下的文件"
+        }
+      ],
+      "summary": "纯清单合集"
+    },
+    {
       "fullName": "CorentinTh/it-tools",
       "url": "https://github.com/CorentinTh/it-tools",
-      "stars": 41571,
+      "stars": 41580,
       "language": "Vue",
       "score": null,
       "grade": null,
@@ -5482,7 +5559,7 @@
     {
       "fullName": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 54764,
+      "stars": 54971,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5499,7 +5576,7 @@
     {
       "fullName": "fighting41love/funNLP",
       "url": "https://github.com/fighting41love/funNLP",
-      "stars": 85217,
+      "stars": 85237,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5508,7 +5585,7 @@
         {
           "code": "stale",
           "label": "一年多没提交",
-          "detail": "最后一次 push 在 957 天前（2024-05-10T07:38:24Z）"
+          "detail": "最后一次 push 在 958 天前（2024-05-10T07:38:24Z）"
         },
         {
           "code": "list",
@@ -5521,7 +5598,7 @@
     {
       "fullName": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": 99537,
+      "stars": 99573,
       "language": "无",
       "score": null,
       "grade": null,
@@ -5536,9 +5613,43 @@
       "summary": "纯清单合集"
     },
     {
+      "fullName": "ripienaar/free-for-dev",
+      "url": "https://github.com/ripienaar/free-for-dev",
+      "stars": 146457,
+      "language": "HTML",
+      "score": null,
+      "grade": null,
+      "reason": "redline",
+      "redlines": [
+        {
+          "code": "list",
+          "label": "纯清单合集",
+          "detail": "名称/简介/标签命中「awesome」，形态是一堆谁都能下的文件"
+        }
+      ],
+      "summary": "纯清单合集"
+    },
+    {
+      "fullName": "iptv-org/iptv",
+      "url": "https://github.com/iptv-org/iptv",
+      "stars": 147549,
+      "language": "TypeScript",
+      "score": null,
+      "grade": null,
+      "reason": "redline",
+      "redlines": [
+        {
+          "code": "list",
+          "label": "纯清单合集",
+          "detail": "名称/简介/标签命中「collection of」，形态是一堆谁都能下的文件"
+        }
+      ],
+      "summary": "纯清单合集"
+    },
+    {
       "fullName": "Shubhamsaboo/awesome-llm-apps",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "stars": 149188,
+      "stars": 149310,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5555,7 +5666,7 @@
     {
       "fullName": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "stars": 180735,
+      "stars": 181360,
       "language": "MDX",
       "score": null,
       "grade": null,
@@ -5572,7 +5683,7 @@
     {
       "fullName": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
-      "stars": 201461,
+      "stars": 201668,
       "language": "Go",
       "score": null,
       "grade": null,
@@ -5589,7 +5700,7 @@
     {
       "fullName": "practical-tutorials/project-based-learning",
       "url": "https://github.com/practical-tutorials/project-based-learning",
-      "stars": 292169,
+      "stars": 292255,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5606,7 +5717,7 @@
     {
       "fullName": "vinta/awesome-python",
       "url": "https://github.com/vinta/awesome-python",
-      "stars": 342052,
+      "stars": 342265,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5623,7 +5734,7 @@
     {
       "fullName": "awesome-selfhosted/awesome-selfhosted",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "stars": 349263,
+      "stars": 349584,
       "language": "无",
       "score": null,
       "grade": null,
@@ -5640,7 +5751,7 @@
     {
       "fullName": "public-apis/public-apis",
       "url": "https://github.com/public-apis/public-apis",
-      "stars": 506122,
+      "stars": 506225,
       "language": "Python",
       "score": null,
       "grade": null,
@@ -5657,7 +5768,7 @@
     {
       "fullName": "codecrafters-io/build-your-own-x",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "stars": 570819,
+      "stars": 570974,
       "language": "Markdown",
       "score": null,
       "grade": null,
